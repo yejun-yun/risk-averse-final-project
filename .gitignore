@@ -4,3 +4,8 @@ __pycache__/
 *.pyc
 .DS_Store
 .ruff_cache/
+
+# the paper (Overleaf), kept locally only
+paper/
+# days 1-3 cache written by vendingbench_setting/env.py (copied into logs/vendingbench_setting/histories)
+logs/vendingbench_setting/prefixes/

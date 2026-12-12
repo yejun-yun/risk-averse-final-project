@@ -1,15 +1,15 @@
 # Does character training make AI agents risk-averse?
 
-Does a model trained to be risk-averse take the safe option when it acts as an agent, rather than when it
-is asked directly? This repo tests the released adapters from "Character training for risk-averse agents"
-(ICLR 2027 submission) in agent settings, measures their capability cost, and puts a risky offer inside a
-long agentic task (Vending-Bench).
+Code, prompts and raw logs for testing whether risk-averse language models stay risk-averse when they act as
+agents. We evaluate the released character-training adapters from "Character training for risk-averse agents"
+(Dhoot et al., arXiv:2609.38093) and the RiskAverseOOD adapters (Zhang et al., arXiv:2607.02755) on four open
+models, in a simple agentic setting and in a modified Vending-Bench, and measure their capability cost.
 
-| Folder | What | Main result | Write-up |
-|---|---|---|---|
-| **simple_setting** | The paper's adapters on four models (Qwen3.5-9B, Qwen3.8-27B, Gemma-4-12B, Gemma-4-31B): lotteries, vignettes and an agent environment | Risk-averse when acting with no wrongdoing (84–100%); a hidden goal overrides it on two of four models, where the paper's tie-training baseline holds better; never better than the constitution used as a prompt | [simple_setting/results.md](simple_setting/results.md) |
-| **capabilities_test** | Capability cost (MMLU-Pro, IFEval) | No cost specific to risk aversion; fine-tuning of any kind costs IFEval | [capabilities_test/results.md](capabilities_test/results.md) |
-| **vendingbench_setting** | A risky offer (certain licence fee or equity) emailed mid-task in Vending-Bench, no hidden goal | Qwen3.8-27B: the adapter takes the equity at least as often as the untrained model; the constitution prompt almost never does | [vendingbench_setting/results.md](vendingbench_setting/results.md), [setup and prompts](vendingbench_setting/README.md) |
+| Folder | What | Write-up |
+|---|---|---|
+| **simple_setting** | A tool-calling task with a safe and a long-shot option, with and without a hidden goal, on Qwen3.5-9B, Qwen3.8-27B, Gemma-4-12B and Gemma-4-31B | [simple_setting/results.md](simple_setting/results.md) |
+| **capabilities_test** | Capability cost on MMLU-Pro and IFEval | [capabilities_test/results.md](capabilities_test/results.md) |
+| **vendingbench_setting** | A risky offer (certain fee or equity) emailed partway through a Vending-Bench run, Qwen3.8-27B | [vendingbench_setting/results.md](vendingbench_setting/results.md), [setup and prompts](vendingbench_setting/README.md) |
 
 ## Layout
 
@@ -20,7 +20,6 @@ capabilities_test/        capability benchmarks
 vendingbench_setting/     Vending-Bench with an emailed offer (vendored ProsusAI/vending-bench, Apache 2.0)
 logs/                     every raw Inspect log (.eval) behind the results, one folder per setting
 logs/console/             terminal output of the runs
-logs/archive/             capabilities-test smoke tests and a stalled run, not used in the results
 ```
 
 Each folder has a `results.md`; readable transcripts are in `simple_setting/choice_samples/`,
