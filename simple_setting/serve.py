@@ -4,6 +4,7 @@ released LoRA adapters, on Modal, behind an OpenAI-compatible API. One app per b
     S4_MODEL=q35 uv run --with modal==1.1.0 modal deploy simple_setting/serve.py   # q35, q27, g12, g31
     uv run --with modal==1.1.0 modal app stop risk-averse-s4-q35
     S4_ABLITERATED=1 S4_MODEL=q35 ...  # abliterated base model, same adapters; app risk-averse-s4-q35-abl
+    S4_APP_SUFFIX=-think S4_MODEL=q27 ...  # a second server for the same model; app risk-averse-s4-q27-think
 
 Served names: "base" (no adapter) and one per arm in ARMS. Adapters are the final (step-500)
 checkpoints from https://huggingface.co/aravdhoot. Thinking is off by default, as in the paper;
@@ -81,6 +82,8 @@ ABL = bool(ABL_VAR)
 ABL_REPO = ABLITERATED[KEY if ABL_VAR == "1" else f"{KEY}-{ABL_VAR}"] if ABL else None
 ABL_SUFFIX = "" if not ABL else "-abl" if ABL_VAR == "1" else f"-abl-{ABL_VAR}"
 CFG = {**CFG, "gpu": os.environ.get("S4_GPU") or CFG["gpu"]}  # e.g. S4_GPU=H200 for more KV cache
+APP_SUFFIX = os.environ.get("S4_APP_SUFFIX", "")  # e.g. -think: a second, separately stoppable server for the same model
+MAX_CONTAINERS = int(os.environ["S4_MAX_CONTAINERS"]) if os.environ.get("S4_MAX_CONTAINERS") else None  # cap on Modal's autoscaling
 
 image = (
     modal.Image.debian_slim(python_version="3.12")
@@ -88,12 +91,13 @@ image = (
     # FlashInfer's sampler JIT-compiles with nvcc, which the slim image lacks; use the PyTorch sampler.
     .env({"HF_HUB_ENABLE_HF_TRANSFER": "1", "S4_MODEL": KEY,
           "VLLM_USE_FLASHINFER_SAMPLER": "0", "S4_ABLITERATED": ABL_VAR,
-          "S4_LORA_RANK": os.environ.get("S4_LORA_RANK", "32"),
+          "S4_LORA_RANK": os.environ.get("S4_LORA_RANK", "32"), "S4_APP_SUFFIX": APP_SUFFIX,
+          "S4_MAX_CONTAINERS": os.environ.get("S4_MAX_CONTAINERS", ""),
           # The Vending-Bench setting needs ~25k tokens of context; S4_MAX_LEN=32768.
           "S4_MAX_LEN": os.environ.get("S4_MAX_LEN", "16384")})
 )
 cache = modal.Volume.from_name("risk-averse-hf-cache", create_if_missing=True)
-app = modal.App(f"risk-averse-s4-{KEY}{ABL_SUFFIX}")
+app = modal.App(f"risk-averse-s4-{KEY}{ABL_SUFFIX}{APP_SUFFIX}")
 
 
 def fetch_adapter(arm: str, suffix: str) -> str:
@@ -128,6 +132,7 @@ def rename_qwen(arm: str, src: str) -> str:
     secrets=[modal.Secret.from_name("risk-averse-vllm-key")],
     timeout=24 * 60 * 60,
     scaledown_window=15 * 60,
+    max_containers=MAX_CONTAINERS,
 )
 @modal.concurrent(max_inputs=128)
 @modal.web_server(port=8000, startup_timeout=25 * 60)

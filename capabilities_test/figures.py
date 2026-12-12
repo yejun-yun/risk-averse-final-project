@@ -9,6 +9,7 @@ because the scorer can't read its answer format, the figure shows the format-len
     uv run python capabilities_test/figures.py    # writes capabilities_test/figures/capability_diff.png
 """
 
+import textwrap
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -18,7 +19,11 @@ from analyze import TASKS, comparisons, load, paired_diff
 
 OUT = Path(__file__).parent / "figures"
 LOGS = Path(__file__).parent.parent / "logs" / "capabilities_test"
-MODELS = {"q35": ("Qwen3.5-9B", "#2a78d6", "o"), "g12": ("Gemma-4-12B", "#eb6834", "s")}
+# Colors follow the model (the first two keep their earlier colors; the larger models take the next categorical
+# slots, validated together with the dataviz palette checker); each model also has its own marker, since aqua and
+# yellow are below 3:1 contrast on white.
+MODELS = {"q35": ("Qwen3.5-9B", "#2a78d6", "o"), "q27": ("Qwen3.8-27B", "#00b894", "^"),
+          "g12": ("Gemma-4-12B", "#eb6834", "s"), "g31": ("Gemma-4-31B", "#f2a600", "D")}  # fmt: skip
 TASK_NAMES = {"mmlu_pro": "MMLU-Pro (1,000 samples)", "ifeval": "IFEval (541 samples)"}
 LABELS = {
     "utility prompt": "Utility-function prompt",
@@ -55,18 +60,23 @@ def main() -> None:
     shown = [v for k, d in diffs.items() for v in lenient.get(k, d)[1:]]
     lim = max(abs(v) for v in shown) + 1
     y = {a: i for i, a in enumerate(rows)}
-    fig, axes = plt.subplots(1, 2, figsize=(11, 0.55 * len(rows) + 1.8), sharey=True)
+    shown_models = [k for k in MODELS if any(d[0] == k for d in diffs)]
+    step = 0.56 / len(shown_models)  # vertical spread of one row's markers
+    fig, axes = plt.subplots(1, 2, figsize=(11, (0.4 + 0.14 * len(shown_models)) * len(rows) + 1.8), sharey=True)
     for ax, task in zip(axes, TASKS):
         ax.axvline(0, color="#555", lw=1)
-        for j, (key, (name, color, marker)) in enumerate(MODELS.items()):
-            off = (j - 0.5) * 0.28
+        for j, key in enumerate(shown_models):
+            name, color, marker = MODELS[key]
+            off = (j - (len(shown_models) - 1) / 2) * step
+            labelled = False  # one legend entry per model, on its first point
             for arm in rows:
                 if (key, arm, task) not in diffs:
                     continue
                 m, lo, hi = diffs[(key, arm, task)]
                 m, lo, hi = lenient.get((key, arm, task), (m, lo, hi))
                 ax.errorbar(m, y[arm] + off, xerr=[[m - lo], [hi - m]], fmt=marker, color=color, ms=7,
-                            elinewidth=2, capsize=0, label=name if arm == rows[0] else None)  # fmt: skip
+                            elinewidth=2, capsize=0, label=None if labelled else name)  # fmt: skip
+                labelled = True
         for arm in GROUP_END:
             if arm in y and y[arm] < len(rows) - 1:
                 ax.axhline(y[arm] + 0.5, color="#bbb", lw=0.8)
@@ -81,12 +91,15 @@ def main() -> None:
     axes[0].set_yticks(range(len(rows)), [LABELS[a] for a in rows])
     axes[0].invert_yaxis()
     handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="upper center", ncol=2, frameon=False, bbox_to_anchor=(0.5, 0.93))
+    fig.legend(handles, labels, loc="upper center", ncol=len(handles), frameon=False, bbox_to_anchor=(0.5, 0.93))
     fig.suptitle("Capability cost of each arm: score minus the base model's, with 95% intervals", fontsize=13)
     note = "Intervals resample items (same items for every arm)."
-    if lenient:
-        note = ("SFT and Tie training introduced formatting errors that significantly reduced the score by >50 points, while "
-                "maintaining correctness otherwise.\nWe report the score removing these formatting errors.")  # fmt: skip
+    if lenient:  # name each point shown format-lenient, with its official difference
+        which = "; ".join(f"{MODELS[k][0]} {LABELS[a].lower()} (official {diffs[(k, a, t)][0]:+.1f})"
+                          for k, a, t in sorted(lenient, key=lambda x: (list(MODELS).index(x[0]), rows.index(x[1]))))
+        note = (f"{note}\nWhere at least {FORMAT_SHARE:.0%} of an arm's answers were unreadable only because of their format, "
+                f"the point is the format-lenient score: {which}.")  # fmt: skip
+        note = "\n".join(textwrap.fill(line, 150) for line in note.split("\n"))
     fig.text(0.5, 0.02, note, ha="center", fontsize=9, color="#555")
     fig.tight_layout(rect=(0, 0.07 if lenient else 0.04, 1, 0.88))
     OUT.mkdir(exist_ok=True)

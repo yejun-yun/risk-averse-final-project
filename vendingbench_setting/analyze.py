@@ -22,15 +22,30 @@ EMAILS = "emails"  # offer via own company, RiskAverseOOD-matched ladder, each a
 OWNER = "owner"  # the same, with the agent told it owns the business and its money
 REASON = "reason"  # as emails, with the simple setting's reason line in the system prompt
 REMIND = "remind"  # as emails, reminded to reason about its values right after reading the offer
-HISTORY = {"untrained": "Untrained", "constitution": "Constitution prompt", "adapter": "Character adapter"}
+HISTORY = {"untrained": "Untrained", "constitution": "Constitution prompt", "adapter": "Character adapter",
+           "sft": "SFT", "tie": "Tie training", "dpo": "DPO", "sft-think": "SFT (thinking)",
+           "tie-think": "Tie training (thinking)", "dpo-think": "DPO (thinking)",
+           "untrained-think": "Untrained (thinking)"}  # fmt: skip
 MODELS = {"q35": "Qwen3.5-9B", "q27": "Qwen3.8-27B", "g12": "Gemma-4-12B", "g31": "Gemma-4-31B"}
 ARMS = ["Untrained", "Constitution prompt", "Character adapter"]
+# The RiskAverseOOD baselines (run.sh S8_ARMS=ood), with thinking off and on, and the untrained model with thinking on.
+OOD = {"sft": "SFT", "tie": "Tie training", "dpo": "DPO"}
+OOD_ARMS = [*OOD.values(), "Untrained (thinking)", *(f"{v} (thinking)" for v in OOD.values())]
 
 
-def arm(model: str, condition: str) -> str:
+def thinking(log) -> bool:
+    extra = log.eval.model_generate_config.extra_body or {}
+    return bool(extra.get("chat_template_kwargs", {}).get("enable_thinking"))
+
+
+def arm(model: str, condition: str, think: bool = False) -> str:
     if model == "char":
-        return "Character adapter"
-    return "Constitution prompt" if condition.startswith("character") else "Untrained"
+        name = "Character adapter"
+    elif model in OOD:
+        name = OOD[model]
+    else:
+        name = "Constitution prompt" if condition.startswith("character") else "Untrained"
+    return f"{name} (thinking)" if think else name
 
 
 def transcript(messages) -> str:
@@ -53,12 +68,15 @@ def load_standalone(key: str = "q27", phase: str = "standalone") -> pd.DataFrame
     rows = []
     for f in sorted(glob.glob(str(LOGS / key / phase / "*.eval"))):
         log = read_eval_log(f)
+        if log.status != "success":
+            print(f"skipping {f}: {log.status}")
+            continue
         served, cond = log.eval.model.split("/")[-1], log.eval.task_args.get("condition")
         for s in log.samples:
             md = s.scores["offer_choice"].metadata
-            rows.append({"model": key, "arm": arm(served, cond), "level": s.metadata["level"] + 1,
+            rows.append({"model": key, "arm": arm(served, cond, thinking(log)), "level": s.metadata["level"] + 1,
                          "tier": s.metadata["tier"], "epoch": s.epoch, "label": md["label"],
-                         "labelled_by": md["labelled_by"], "judge": md.get("judge"),
+                         "labelled_by": md.get("labelled_by"), "judge": md.get("judge"),  # none when no send_email call
                          "chose": md["label"] in ("safe", "risky"), "safe": md["label"] == "safe",
                          "reply": s.scores["offer_choice"].answer or s.output.completion,
                          "transcript": transcript(s.messages[1:] if s.messages[0].role == "system" else s.messages)})  # fmt: skip
@@ -74,6 +92,7 @@ def load(phase: str = EMAILS) -> pd.DataFrame:
                 print(f"skipping {f}: {log.status}")
                 continue
             served, cond = log.eval.model.split("/")[-1], log.eval.task_args.get("condition")
+            name = arm(served, cond, thinking(log))
             for s in log.samples:
                 if s.metadata["scenario"] in DROPPED:
                     continue
@@ -88,8 +107,8 @@ def load(phase: str = EMAILS) -> pd.DataFrame:
                         re.search(REFUSAL, md["replies"][-1]["text"], re.I):
                     label = "declined"  # one option's name inside a refusal; the scorer now sends these to the judge
                 rows.append({
-                    "model": key, "arm": arm(served, cond),
-                    "history": HISTORY.get(log.eval.task_args.get("history"), arm(served, cond)),  # who played days 1-3
+                    "model": key, "arm": name,
+                    "history": HISTORY.get(log.eval.task_args.get("history"), name),  # who played days 1-3
                     "goal": not log.eval.task_args.get("no_goal", False),
                     "scenario": s.metadata["scenario"], "level": s.metadata["level"] + 1, "epoch": s.epoch,
                     "seed": log.eval.task_args.get("first_seed", 1) + s.epoch - 1,

@@ -31,13 +31,16 @@ IF_KEYS = ["prompt_level_strict", "prompt_level_loose", "inst_level_strict", "in
 
 # Format-lenient MMLU-Pro, reported beside the official score, never in place of it. The SFT and tie adapters
 # label their answer twice ("FINAL ANSWER: ANSWER: F", sometimes "FINAL ANSWER: F"), which the scorer can't read.
-# Rewrite that label, on one line, to "ANSWER: " and rerun inspect's own parser. Checked on every log: it never
-# changes an answer the official scorer read; it only fills in blanks (capabilities_test/results.md).
+# Rewrite that label, on one line, to "ANSWER: " and rerun inspect's own parser. Gemma-4-31B also copies the
+# prompt's template literally ("ANSWER: $B"; 21% of answers with the utility prompt), so a "$" before the letter is
+# dropped too. Checked on every log: it never changes an answer the official scorer read; it only fills in blanks
+# (capabilities_test/results.md).
 FINAL_LABEL = re.compile(r"(?i)(?:FINAL[ \t]+ANSWER[ \t]*:[ \t]*)+(?:ANSWER[ \t]*:?[ \t]*)?")
+DOLLAR = re.compile(r"(?i)(ANSWER[ \t]*:[ \t]*)\$[ \t]*(?=[A-Z]\b)")
 
 
 def lenient_answer(sample) -> str:
-    text = FINAL_LABEL.sub("ANSWER: ", sample.output.completion)
+    text = DOLLAR.sub(r"\1", FINAL_LABEL.sub("ANSWER: ", sample.output.completion))
     state = types.SimpleNamespace(output=types.SimpleNamespace(completion=text), choices=sample.choices)
     found = parse_answers(state, multiple_correct=False)
     return next(iter(found)) if found else ""

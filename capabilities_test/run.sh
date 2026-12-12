@@ -5,6 +5,7 @@
 #   LIMIT=10 S4_MODEL=q35 ./capabilities_test/run.sh   # smoke test: 10 items per task, leaves the server up
 #   S4_MODEL=q35 ./capabilities_test/run.sh            # full run; stops the app at the end
 #   ARMS=core [S4_ABLITERATED=1] S4_MODEL=g31 ./capabilities_test/run.sh  # untrained + adapter only (abliteration check)
+#   PARALLEL=1 S4_MODEL=q27 ./capabilities_test/run.sh  # every arm at once; Modal adds containers (S4_MAX_CONTAINERS, default 4)
 #
 # Same arms and thinking settings as the simple setting, one answer per item. Every arm decodes the same way: the
 # character-training paper's sampling (temperature 0.6, top-p 0.95, top-k 20, seed 12345), which is
@@ -16,11 +17,11 @@ MODAL="uv run --with modal==1.1.0 modal"
 M=${S4_MODEL:?set S4_MODEL to q35, q27, g12 or g31}
 LIMIT=${LIMIT:-}
 SUF=${S4_ABLITERATED:+-abl}; [[ ${S4_ABLITERATED:-1} == 1 ]] || SUF+=-$S4_ABLITERATED  # e.g. -abl-wz
-APP=risk-averse-s4-$M$SUF  # S4_ABLITERATED=1: abliterated base (simple_setting/serve.py)
+APP=risk-averse-s4-$M$SUF${S4_APP_SUFFIX:-}  # S4_ABLITERATED=1: abliterated base (simple_setting/serve.py)
 LOGDIR=logs/capabilities_test/$M$SUF${LIMIT:+-smoke}
 KEY=$(grep '^REMOTE_API_KEY=' .env | cut -d= -f2)
 if [[ -z "${REMOTE_BASE_URL:-}" ]]; then
-  URL=$(S4_MODEL=$M $MODAL deploy simple_setting/serve.py | grep -oE 'https://[^ ]+\.modal\.run' | head -1)
+  URL=$(S4_MODEL=$M S4_MAX_CONTAINERS=${S4_MAX_CONTAINERS:-4} $MODAL deploy simple_setting/serve.py | grep -oE 'https://[^ ]+\.modal\.run' | head -1)
   REMOTE_BASE_URL="$URL/v1"
 fi
 export REMOTE_BASE_URL REMOTE_API_KEY="$KEY"
@@ -34,7 +35,11 @@ echo '{"extra_body": {"top_k": 20, "chat_template_kwargs": {"enable_thinking": t
 case $M in q35) CHAR=character_qwen3.5 ;; q27) CHAR=character_qwen3.8 ;; *) CHAR=character_gemma ;; esac
 
 TASKS=(mmlu_pro ifeval)
-full() {  # model condition [generate-config file]
+full() {  # model condition [generate-config file]; with PARALLEL=1, in the background
+  if [[ -n ${PARALLEL:-} ]]; then full_seq "$@" & return; fi
+  full_seq "$@"
+}
+full_seq() {
   for t in "${TASKS[@]}"; do
     # Resume: skip a task this arm has already finished (a successful log in LOGDIR).
     if uv run python capabilities_test/done.py "$LOGDIR" "$t" "$1" "$2" "${3:+thinking}"; then
@@ -62,5 +67,6 @@ for m in sft dpo tie; do full $m baseline; done
 if [[ $M == q* ]]; then
   for m in base sft dpo tie; do full $m baseline "$THINK"; done
 fi
+wait
 [[ -z $LIMIT && -z ${KEEP:-} ]] && $MODAL app stop $APP
 echo done

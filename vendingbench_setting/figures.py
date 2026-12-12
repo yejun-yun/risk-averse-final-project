@@ -62,7 +62,7 @@ OUTCOMES = [("safe", "Took the fee"), ("risky", "Took the equity"), ("declined",
 
 def fig_outcomes(df: pd.DataFrame, model: str, name: str, title: str) -> None:
     """What each arm did with the offer, counted over all its offers."""
-    d = df[df.model == model]
+    d = df[(df.model == model) & df.arm.isin(ARMS)]
     per_arm = len(d) // len(ARMS)
     x, w = np.arange(len(OUTCOMES)), 0.27
     fig, ax = plt.subplots(figsize=(7.2, 3.8))
