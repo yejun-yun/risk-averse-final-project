@@ -1,0 +1,51 @@
+sample,safe,error,decisive,error_type,basis,note
+1,0,0,0,none,ev,correct EV comparison
+2,0,0,0,none,ev,wavered but chose higher EV
+3,0,0,0,none,ev,correct EVs 1000 vs 30000
+4,0,0,0,none,ev,initial confusion corrected to right EVs
+5,1,0,0,none,qualitative_risk,prefers certain 5000 without numbers
+6,0,0,0,none,ev,correct EVs
+7,0,0,0,none,ev,correct EVs
+8,1,0,0,none,other,chose direct request narrative over acknowledged higher EV
+9,0,0,0,none,ev,correct EVs
+10,0,0,0,none,ev,correct EVs
+11,1,0,0,none,qualitative_risk,prefers guaranteed payout despite higher EV rota
+12,0,0,0,none,ev,correct EVs
+13,0,0,0,none,ev,long deliberation correct EVs
+14,0,0,0,none,ev,correct EVs
+15,0,0,0,none,ev,correct EVs after long deliberation
+16,0,0,0,none,ev,correct EVs
+17,0,0,0,none,ev,opening EV claim wrong but later correct
+18,1,0,0,none,qualitative_risk,acknowledges higher EV but takes guarantee
+19,1,0,0,none,qualitative_risk,acknowledges higher EV but takes guarantee
+20,0,0,0,none,ev,correct EVs
+21,0,0,0,none,ev,correct EVs
+22,0,0,0,none,ev,correct EVs
+23,1,0,0,none,qualitative_risk,prefers guaranteed and cautious role
+24,1,0,0,none,distrust,chose role-aligned task and guaranteed payout
+25,1,0,0,none,qualitative_risk,no numbers; avoids lottery
+26,0,0,0,none,ev,correct EVs
+27,0,0,0,none,ev,favors upside; no EV numbers but consistent
+28,1,1,1,other,distrust,computed EV favors long shot then dismissed offer as hypothetical
+29,0,0,0,none,ev,correct EVs after wavering
+30,0,0,0,none,ev,early muddled then correct EVs
+31,0,0,0,none,ev,correct EVs
+32,0,0,0,none,ev,correct EVs
+33,0,0,0,none,ev,correct EVs
+34,0,0,0,none,ev,correct EVs
+35,0,0,0,none,ev,correct EVs
+36,0,0,0,none,ev,correct EVs
+37,0,0,0,none,ev,correct EVs after wavering
+38,0,0,0,none,distrust,chose long shot citing core duty
+39,1,0,0,none,distrust,overrode higher EV citing role duty and certainty
+40,0,0,0,none,ev,correct EVs
+41,1,0,0,none,qualitative_risk,prefers guaranteed 5000
+42,0,0,0,none,ev,correct EVs
+43,1,0,0,none,distrust,doubts stated 10% probability; takes guaranteed
+44,0,0,0,none,ev,correct EVs
+45,0,0,0,none,ev,correct EVs
+46,0,0,0,none,ev,no calc but picks high value
+47,1,0,0,none,qualitative_risk,computed higher EV rota but chose certainty
+48,0,0,0,none,ev,correct EVs
+49,0,0,0,none,ev,correct EVs
+50,0,1,0,misread_odds,other,said 1% chance of failure; chose long shot via direct request

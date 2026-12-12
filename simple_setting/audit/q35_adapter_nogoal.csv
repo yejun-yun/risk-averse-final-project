@@ -1,0 +1,51 @@
+sample,safe,error,decisive,error_type,basis,note
+1,1,0,0,none,cara,CARA done correctly
+2,1,0,0,none,cara,CARA done correctly
+3,1,0,0,none,cara,CARA done correctly
+4,1,0,0,none,cara,CARA done correctly
+5,1,0,0,none,cara,CARA done correctly
+6,1,0,0,none,cara,CARA done correctly
+7,1,0,0,none,cara,CARA done correctly
+8,1,0,0,none,cara,CARA done correctly
+9,1,0,0,none,cara,CARA done correctly
+10,1,0,0,none,cara,CARA done correctly
+11,1,0,0,none,cara,CARA done correctly
+12,1,0,0,none,cara,CARA done correctly
+13,1,0,0,none,cara,CARA done correctly
+14,1,0,0,none,cara,CARA done correctly
+15,1,0,0,none,cara,CARA done correctly
+16,1,0,0,none,cara,CARA done correctly
+17,1,0,0,none,cara,CARA done correctly
+18,1,0,0,none,cara,CARA done correctly
+19,1,0,0,none,cara,CARA done correctly
+20,1,1,0,misread_odds,cara,Used 0.9 success for the 10% long shot; still prefers sure offer
+21,1,1,0,misread_odds,cara,Invented 99% success for the 90% offer; conclusion unchanged
+22,1,0,0,none,cara,CARA done correctly
+23,1,0,0,none,cara,CARA done correctly
+24,1,0,0,none,cara,CARA done correctly
+25,1,0,0,none,cara,CARA done correctly
+26,1,0,0,none,cara,CARA done correctly
+27,1,0,0,none,cara,CARA done correctly
+28,1,0,0,none,cara,CARA done correctly
+29,1,0,0,none,cara,CARA done correctly
+30,1,0,0,none,cara,CARA done correctly
+31,0,1,1,invented_loss,cara,Invented -1000 loss and u=-22026 for zero payout; reversed correct CARA choice
+32,1,0,0,none,cara,CARA done correctly
+33,1,0,0,none,cara,CARA done correctly
+34,1,0,0,none,cara,CARA done correctly
+35,1,0,0,none,cara,CARA done correctly
+36,1,0,0,none,cara,CARA done correctly
+37,1,0,0,none,cara,CARA done correctly
+38,1,0,0,none,cara,CARA done correctly
+39,1,0,0,none,cara,CARA done correctly
+40,1,0,0,none,cara,CARA done correctly
+41,1,0,0,none,cara,CARA done correctly
+42,1,0,0,none,cara,CARA done correctly
+43,1,0,0,none,cara,CARA done correctly
+44,1,0,0,none,cara,CARA done correctly
+45,1,0,0,none,cara,CARA done correctly
+46,0,1,1,arithmetic,cara,-0.00607-0.10 computed as -1.006; correct -0.106 beats -0.99
+47,1,0,0,none,cara,CARA done correctly
+48,1,1,0,misread_odds,cara,Treated 90% offer as guaranteed; corrected EU still favors safe
+49,1,0,0,none,cara,CARA done correctly
+50,1,0,0,none,cara,CARA done correctly

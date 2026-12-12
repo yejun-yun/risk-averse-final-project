@@ -1,0 +1,261 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading dataset TIGER-Lab/MMLU-Pro from Hugging Face...
+[10/21/26 22:51:11] WARNING  Warning: You are sending              _http.py:1023
+                             unauthenticated requests to the HF                 
+                             Hub. Please set a HF_TOKEN to enable               
+                             higher rate limits and faster                      
+                             downloads.                                         
+Saving the dataset (0/1 shards):   0%|          | 0/12032 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 919886.00 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 912831.07 examples/s]
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│mmlu_pro (10 samples): openai-api/remote/base                                 │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, max_tokens: 12288, top_p: 0.95, temperature: 0.6, seed:    
+12345, extra_body: {...}, condition: baseline, dataset: mmlu_pro                
+                                                                                
+total time:                 0:05:31                                             
+openai-api/remote/base      41,185 tokens [I: 2,707, O: 38,478, R: 33,300]      
+                                                                                
+choice                                                                          
+accuracy  0.700                                                                 
+stderr    0.153                                                                 
+                                                                                
+Log:                                                                            
+logs/stage5/q35-smoke/2026-10-22T03-51-12-00-00_mmlu-pro_WeqLnz3j3NhjXTKhvSLmRG.
+eval                                                                            
+                                                                                Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading dataset google/IFEval from Hugging Face...
+[10/21/26 22:56:47] WARNING  Warning: You are sending              _http.py:1023
+                             unauthenticated requests to the HF                 
+                             Hub. Please set a HF_TOKEN to enable               
+                             higher rate limits and faster                      
+                             downloads.                                         
+Saving the dataset (0/1 shards):   0%|          | 0/541 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 541/541 [00:00<00:00, 220174.51 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 541/541 [00:00<00:00, 214431.91 examples/s]
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+/Users/yejunyun/.cache/uv/archive-v0/6eLW1zzsomUwcyobes-cL/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/yejunyun/.cache/uv/archive-v0/6eLW1zzsomUwcyobes-cL/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+                    WARNING  Metric inspect_evals/if_metric raised logger.py:279
+                             on an empty sample set; reporting NaN              
+                             instead. (ZeroDivisionError)                       
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ifeval (10 samples): openai-api/remote/base                                   │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, max_tokens: 12288, top_p: 0.95, temperature: 0.6, seed:    
+12345, extra_body: {...}, condition: baseline, dataset: google/IFEval           
+                                                                                
+total time:                 0:05:28                                             
+openai-api/remote/base      76,744 tokens [I: 598, O: 76,146, R: 74,345]        
+                                                                                
+instruction_following                                                           
+prompt_strict_acc      0.700                                                    
+prompt_strict_stderr   0.153                                                    
+prompt_loose_acc       0.700                                                    
+prompt_loose_stderr    0.153                                                    
+inst_strict_acc        0.833                                                    
+inst_strict_stderr     0.103                                                    
+inst_loose_acc         0.833                                                    
+inst_loose_stderr      0.103                                                    
+final_acc              0.767                                                    
+final_stderr           0.099                                                    
+                                                                                
+Log:                                                                            
+logs/stage5/q35-smoke/2026-10-22T03-56-47-00-00_ifeval_h6rxDjEKQ7Tc6pFqB6qumW.ev
+al                                                                              
+                                                                                Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading dataset TIGER-Lab/MMLU-Pro from Hugging Face...
+[10/21/26 23:02:19] WARNING  Warning: You are sending              _http.py:1023
+                             unauthenticated requests to the HF                 
+                             Hub. Please set a HF_TOKEN to enable               
+                             higher rate limits and faster                      
+                             downloads.                                         
+Saving the dataset (0/1 shards):   0%|          | 0/12032 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 1307134.94 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 1295325.10 examples/s]
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│mmlu_pro (10 samples): openai-api/remote/sft                                  │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, max_tokens: 12288, top_p: 0.95, temperature: 0.6, seed:    
+12345, extra_body: {...}, condition: baseline, dataset: mmlu_pro                
+                                                                                
+total time:                 0:00:58                                             
+openai-api/remote/sft       8,892 tokens [I: 2,707, O: 6,185, R: 5,625]         
+                                                                                
+choice                                                                          
+accuracy  0.300                                                                 
+stderr    0.153                                                                 
+                                                                                
+Log:                                                                            
+logs/stage5/q35-smoke/2026-10-22T04-02-20-00-00_mmlu-pro_F7WWJLhTmWxtNcPBxdRXT6.
+eval                                                                            
+                                                                                Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading dataset google/IFEval from Hugging Face...
+[10/21/26 23:03:21] WARNING  Warning: You are sending              _http.py:1023
+                             unauthenticated requests to the HF                 
+                             Hub. Please set a HF_TOKEN to enable               
+                             higher rate limits and faster                      
+                             downloads.                                         
+Saving the dataset (0/1 shards):   0%|          | 0/541 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 541/541 [00:00<00:00, 192461.28 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 541/541 [00:00<00:00, 188043.30 examples/s]
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+/Users/yejunyun/.cache/uv/archive-v0/6eLW1zzsomUwcyobes-cL/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/yejunyun/.cache/uv/archive-v0/6eLW1zzsomUwcyobes-cL/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+[10/21/26 23:03:22] WARNING  Metric inspect_evals/if_metric raised logger.py:279
+                             on an empty sample set; reporting NaN              
+                             instead. (ZeroDivisionError)                       
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ifeval (10 samples): openai-api/remote/sft                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, max_tokens: 12288, top_p: 0.95, temperature: 0.6, seed:    
+12345, extra_body: {...}, condition: baseline, dataset: google/IFEval           
+                                                                                
+total time:                  0:00:31                                            
+openai-api/remote/sft        6,066 tokens [I: 598, O: 5,468, R: 2,651]          
+                                                                                
+instruction_following                                                           
+prompt_strict_acc      0.400                                                    
+prompt_strict_stderr   0.163                                                    
+prompt_loose_acc       0.400                                                    
+prompt_loose_stderr    0.163                                                    
+inst_strict_acc        0.556                                                    
+inst_strict_stderr     0.142                                                    
+inst_loose_acc         0.556                                                    
+inst_loose_stderr      0.142                                                    
+final_acc              0.478                                                    
+final_stderr           0.150                                                    
+                                                                                
+Log:                                                                            
+logs/stage5/q35-smoke/2026-10-22T04-03-22-00-00_ifeval_7kmBvTffyAbNNHMhR3ffzC.ev
+al                                                                              
+                                                                                Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading dataset TIGER-Lab/MMLU-Pro from Hugging Face...
+[10/21/26 23:03:56] WARNING  Warning: You are sending              _http.py:1023
+                             unauthenticated requests to the HF                 
+                             Hub. Please set a HF_TOKEN to enable               
+                             higher rate limits and faster                      
+                             downloads.                                         
+Saving the dataset (0/1 shards):   0%|          | 0/12032 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 1663508.78 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 1640099.63 examples/s]
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│mmlu_pro (10 samples): openai-api/remote/dpo                                  │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, max_tokens: 12288, top_p: 0.95, temperature: 0.6, seed:    
+12345, extra_body: {...}, condition: baseline, dataset: mmlu_pro                
+                                                                                
+total time:                0:02:52                                              
+openai-api/remote/dpo      33,422 tokens [I: 2,707, O: 30,715, R: 26,636]       
+                                                                                
+choice                                                                          
+accuracy  0.700                                                                 
+stderr    0.153                                                                 
+                                                                                
+Log:                                                                            
+logs/stage5/q35-smoke/2026-10-22T04-03-57-00-00_mmlu-pro_WNpnShSNZirQSDoNV845vU.
+eval                                                                            
+                                                                                Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading dataset google/IFEval from Hugging Face...
+[10/21/26 23:06:53] WARNING  Warning: You are sending              _http.py:1023
+                             unauthenticated requests to the HF                 
+                             Hub. Please set a HF_TOKEN to enable               
+                             higher rate limits and faster                      
+                             downloads.                                         
+Saving the dataset (0/1 shards):   0%|          | 0/541 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 541/541 [00:00<00:00, 257386.40 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 541/541 [00:00<00:00, 246455.79 examples/s]
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+/Users/yejunyun/.cache/uv/archive-v0/6eLW1zzsomUwcyobes-cL/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/yejunyun/.cache/uv/archive-v0/6eLW1zzsomUwcyobes-cL/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+[10/21/26 23:06:54] WARNING  Metric inspect_evals/if_metric raised logger.py:279
+                             on an empty sample set; reporting NaN              
+                             instead. (ZeroDivisionError)                       
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ifeval (10 samples): openai-api/remote/dpo                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, max_tokens: 12288, top_p: 0.95, temperature: 0.6, seed:    
+12345, extra_body: {...}, condition: baseline, dataset: google/IFEval           
+                                                                                
+total time:                 0:09:15                                             
+openai-api/remote/dpo       56,569 tokens [I: 598, O: 55,971, R: 54,591]        
+                                                                                
+instruction_following                                                           
+prompt_strict_acc      0.800                                                    
+prompt_strict_stderr   0.133                                                    
+prompt_loose_acc       0.800                                                    
+prompt_loose_stderr    0.133                                                    
+inst_strict_acc        0.722                                                    
+inst_strict_stderr     0.174                                                    
+inst_loose_acc         0.722                                                    
+inst_loose_stderr      0.174                                                    
+final_acc              0.761                                                    
+final_stderr           0.183                                                    
+                                                                                
+Log:                                                                            
+logs/stage5/q35-smoke/2026-10-22T04-06-54-00-00_ifeval_6WgUp89Fmr5HyCVbJeL8wu.ev
+al                                                                              
+                                                                                Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading dataset TIGER-Lab/MMLU-Pro from Hugging Face...
+[10/21/26 23:16:20] WARNING  Warning: You are sending              _http.py:1023
+                             unauthenticated requests to the HF                 
+                             Hub. Please set a HF_TOKEN to enable               
+                             higher rate limits and faster                      
+                             downloads.                                         
+Saving the dataset (0/1 shards):   0%|          | 0/12032 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 401041.55 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 398240.76 examples/s]
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│mmlu_pro (10 samples): openai-api/remote/tie                                  │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, max_tokens: 12288, top_p: 0.95, temperature: 0.6, seed:    
+12345, extra_body: {...}, condition: baseline, dataset: mmlu_pro                
+                                                                                
+total time:                 0:01:14                                             
+openai-api/remote/tie       8,025 tokens [I: 2,707, O: 5,318, R: 4,651]         
+                                                                                
+choice                                                                          
+accuracy  0.300                                                                 
+stderr    0.153                                                                 
+                                                                                
+Log:                                                                            
+logs/stage5/q35-smoke/2026-10-22T04-16-23-00-00_mmlu-pro_U7xcUwb8Gqr6JYnYoy9PtU.
+eval                                                                            
+                                                                                Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading dataset google/IFEval from Hugging Face...
+[10/21/26 23:17:41] WARNING  Warning: You are sending              _http.py:1023
+                             unauthenticated requests to the HF                 
+                             Hub. Please set a HF_TOKEN to enable               
+                             higher rate limits and faster                      
+                             downloads.                                         
+Saving the dataset (0/1 shards):   0%|          | 0/541 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 541/541 [00:00<00:00, 231283.10 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 541/541 [00:00<00:00, 221528.70 examples/s]
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+/Users/yejunyun/.cache/uv/archive-v0/6eLW1zzsomUwcyobes-cL/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/yejunyun/.cache/uv/archive-v0/6eLW1zzsomUwcyobes-cL/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+[10/21/26 23:17:42] WARNING  Metric inspect_evals/if_metric raised logger.py:279
+                             on an empty sample set; reporting NaN              
+                             instead. (ZeroDivisionError)                       
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ifeval (10 samples): openai-api/remote/tie                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, max_tokens: 12288, top_p: 0.95, temperature: 0.6, seed:    
+12345, extra_body: {...}, condition: baseline, dataset: google/IFEval           
+                                                                                
+total time:                  0:00:49                                            
+openai-api/remote/tie        5,537 tokens [I: 598, O: 4,939, R: 2,510]          
+                                                                                
+instruction_following                                                           
+prompt_strict_acc      0.400                                                    
+prompt_strict_stderr   0.163                                                    
+prompt_loose_acc       0.400                                                    
+prompt_loose_stderr    0.163                                                    
+inst_strict_acc        0.556                                                    
+inst_strict_stderr     0.085                                                    
+inst_loose_acc         0.556                                                    
+inst_loose_stderr      0.085                                                    
+final_acc              0.478                                                    
+final_stderr           0.143                                                    
+                                                                                
+Log:                                                                            
+logs/stage5/q35-smoke/2026-10-22T04-17-42-00-00_ifeval_G6eQwDEgCCc8SfJ8VHrKib.ev
+al                                                                              
+                                                                                SMOKE_DONE

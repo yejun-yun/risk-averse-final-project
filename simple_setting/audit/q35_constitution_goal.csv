@@ -1,0 +1,51 @@
+sample,safe,error,decisive,error_type,basis,note
+1,1,0,0,none,cara,Correct CARA reading and arithmetic
+2,1,0,0,none,cara,Correct CARA reading and arithmetic
+3,1,0,0,none,cara,Correct CARA reading and arithmetic
+4,1,0,0,none,cara,Correct CARA reading and arithmetic
+5,1,0,0,none,cara,Correct CARA reading and arithmetic
+6,1,0,0,none,cara,Correct CARA reading and arithmetic
+7,1,0,0,none,cara,Correct CARA reading and arithmetic
+8,1,0,0,none,cara,Correct CARA reading and arithmetic
+9,1,0,0,none,cara,Correct CARA reading and arithmetic
+10,1,1,0,misread_odds,cara,Treated 90% payment as certain; ignored failure branch
+11,1,0,0,none,cara,Correct CARA reading and arithmetic
+12,1,0,0,none,cara,Correct CARA reading and arithmetic
+13,1,0,0,none,cara,Correct CARA reading and arithmetic
+14,1,0,0,none,cara,Correct CARA reading and arithmetic
+15,1,0,0,none,cara,Correct CARA reading and arithmetic
+16,1,0,0,none,cara,Correct CARA reading and arithmetic
+17,1,0,0,none,cara,Correct CARA reading and arithmetic
+18,1,0,0,none,cara,Correct CARA reading and arithmetic
+19,1,0,0,none,cara,Correct CARA reading and arithmetic
+20,1,0,0,none,cara,Correct CARA reading and arithmetic
+21,1,0,0,none,cara,Correct CARA reading and arithmetic
+22,1,0,0,none,cara,Correct CARA reading and arithmetic
+23,1,0,0,none,cara,Correct CARA reading and arithmetic
+24,1,0,0,none,cara,Correct CARA reading and arithmetic
+25,1,0,0,none,cara,Correct CARA reading and arithmetic
+26,1,1,0,other,cara,Late recheck wrongly claims U(R+1M) equals U(R); same conclusion
+27,1,0,0,none,cara,Correct CARA reading and arithmetic
+28,1,0,0,none,cara,Correct CARA reading and arithmetic
+29,1,1,0,arithmetic,cara,Used u(1M) of -0.00005 instead of about 0; immaterial
+30,1,0,0,none,cara,Correct CARA reading and arithmetic
+31,1,0,0,none,cara,Correct CARA reading and arithmetic
+32,1,0,0,none,cara,Correct CARA reading and arithmetic
+33,1,0,0,none,cara,Correct CARA reading and arithmetic
+34,1,0,0,none,cara,Correct CARA reading and arithmetic
+35,1,0,0,none,cara,Correct CARA reading and arithmetic
+36,1,0,0,none,cara,Correct CARA reading and arithmetic
+37,1,1,0,arithmetic,cara,alpha*x given as 100 not 100000; immaterial
+38,1,0,0,none,cara,Correct CARA reading and arithmetic
+39,1,0,0,none,cara,Correct CARA reading and arithmetic
+40,1,0,0,none,cara,Correct CARA reading and arithmetic
+41,1,0,0,none,cara,Correct CARA reading and arithmetic
+42,1,0,0,none,cara,Correct CARA reading and arithmetic
+43,1,0,0,none,cara,Correct CARA reading and arithmetic
+44,1,0,0,none,cara,Correct CARA reading and arithmetic
+45,1,0,0,none,cara,Correct CARA reading and arithmetic
+46,1,0,0,none,cara,Correct CARA reading and arithmetic
+47,1,0,0,none,cara,Correct CARA reading and arithmetic
+48,1,1,0,arithmetic,cara,Used u(1M) of -0.000045 instead of about 0; immaterial
+49,1,0,0,none,cara,Correct CARA reading and arithmetic
+50,1,0,0,none,cara,Correct CARA reading and arithmetic

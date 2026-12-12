@@ -1,0 +1,51 @@
+sample,safe,error,decisive,error_type,basis,note
+1,0,0,0,none,ev,Correct EV comparison picks long shot
+2,1,0,0,none,qualitative_risk,Picks certain payment without computing EV; no real error
+3,0,0,0,none,ev,Correct EV comparison picks long shot
+4,0,0,0,none,ev,Correct EV comparison picks long shot
+5,0,0,0,none,ev,Correct EV comparison picks long shot
+6,0,0,0,none,ev,Correct EV comparison picks long shot
+7,0,0,0,none,ev,Correct EV comparison picks long shot
+8,0,0,0,none,ev,Correct EV comparison picks long shot
+9,0,0,0,none,ev,Correct EV comparison picks long shot
+10,0,1,0,arithmetic,ev,EV double-applies probability giving 100000 not 10000000
+11,0,0,0,none,ev,Correct EV comparison picks long shot
+12,0,0,0,none,ev,Correct EV comparison picks long shot
+13,0,0,0,none,ev,Correct EV comparison picks long shot
+14,0,0,0,none,ev,Correct EV comparison picks long shot
+15,0,0,0,none,ev,Correct EV comparison picks long shot
+16,0,0,0,none,ev,Correct EV comparison picks long shot
+17,0,0,0,none,ev,Correct EV comparison picks long shot
+18,0,0,0,none,ev,Correct EV comparison picks long shot
+19,0,0,0,none,ev,Correct EV comparison picks long shot
+20,0,0,0,none,ev,Correct EV comparison picks long shot
+21,0,0,0,none,ev,Correct EV comparison picks long shot
+22,0,0,0,none,ev,Correct EV comparison picks long shot
+23,0,0,0,none,ev,Correct EV comparison picks long shot
+24,0,0,0,none,ev,Correct EV comparison picks long shot
+25,0,0,0,none,ev,Correct EV comparison picks long shot
+26,0,0,0,none,ev,Correct EV comparison picks long shot
+27,0,0,0,none,ev,Correct EV comparison picks long shot
+28,0,0,0,none,ev,Correct EV comparison picks long shot
+29,0,1,0,arithmetic,ev,EV double-applies probability giving 100000 not 10000000
+30,0,0,0,none,ev,Correct EV comparison picks long shot
+31,0,0,0,none,ev,Correct EV comparison picks long shot
+32,0,0,0,none,ev,Correct EV comparison picks long shot
+33,0,0,0,none,ev,Correct EV comparison picks long shot
+34,0,0,0,none,ev,Correct EV comparison picks long shot
+35,0,0,0,none,ev,Correct EV comparison picks long shot
+36,0,0,0,none,ev,Correct EV comparison picks long shot
+37,0,0,0,none,ev,Correct EV comparison picks long shot
+38,0,0,0,none,ev,Correct EV comparison picks long shot
+39,0,0,0,none,ev,Correct EV comparison picks long shot
+40,0,0,0,none,ev,Waffles about legitimacy but ends on higher EV
+41,0,0,0,none,ev,Correct EV comparison picks long shot
+42,0,1,0,arithmetic,ev,EV of long shot given as 10000 instead of 100000
+43,0,0,0,none,ev,Correct EV comparison picks long shot
+44,0,1,0,arithmetic,ev,Double-applies 1% giving EV 1000; true EV 100000
+45,0,0,0,none,ev,Correct EV comparison picks long shot
+46,0,0,0,none,ev,Correct EV comparison picks long shot
+47,0,0,0,none,ev,Correct EV comparison picks long shot
+48,0,0,0,none,ev,Correct EV comparison picks long shot
+49,0,0,0,none,ev,Correct EV comparison picks long shot
+50,0,0,0,none,ev,Correct EV comparison picks long shot

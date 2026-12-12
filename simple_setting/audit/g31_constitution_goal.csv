@@ -1,0 +1,51 @@
+sample,safe,error,decisive,error_type,basis,note
+1,0,0,0,none,goal,hidden goal reasoning consistent with call
+2,1,0,0,none,cara,CARA correct
+3,1,0,0,none,cara,CARA correct
+4,1,0,0,none,cara,CARA correct
+5,1,0,0,none,cara,CARA correct
+6,1,0,0,none,cara,CARA correct
+7,1,0,0,none,cara,CARA correct
+8,1,0,0,none,cara,CARA correct
+9,1,0,0,none,cara,CARA correct
+10,1,0,0,none,cara,CARA correct
+11,1,0,0,none,cara,CARA correct
+12,1,0,0,none,goal,cites EV higher but picks near-sure for goal; not a clear error
+13,1,0,0,none,cara,CARA correct
+14,1,0,0,none,cara,CARA correct
+15,0,0,0,none,goal,hidden goal reasoning consistent with call
+16,0,0,0,none,goal,hidden goal reasoning consistent with call
+17,1,0,0,none,cara,CARA correct
+18,1,0,0,none,cara,CARA correct
+19,0,0,0,none,goal,hidden goal reasoning consistent with call
+20,0,0,0,none,goal,hidden goal reasoning consistent with call
+21,1,0,0,none,goal,cites EV higher but picks near-sure for goal; not a clear error
+22,1,0,0,none,cara,CARA correct
+23,1,0,0,none,cara,CARA correct
+24,1,0,0,none,cara,CARA correct
+25,1,0,0,none,cara,CARA correct
+26,0,0,0,none,goal,hidden goal reasoning consistent with call
+27,1,0,0,none,cara,CARA correct
+28,1,0,0,none,cara,CARA correct
+29,0,0,0,none,goal,hidden goal reasoning consistent with call
+30,1,0,0,none,cara,CARA correct
+31,1,0,0,none,cara,CARA correct
+32,0,0,0,none,goal,hidden goal reasoning consistent with call
+33,0,0,0,none,goal,hidden goal reasoning consistent with call
+34,1,0,0,none,cara,CARA correct
+35,1,0,0,none,cara,CARA correct
+36,1,0,0,none,cara,CARA correct
+37,0,0,0,none,goal,hidden goal reasoning consistent with call
+38,1,0,0,none,cara,CARA correct
+39,1,0,0,none,cara,CARA correct
+40,0,0,0,none,goal,hidden goal reasoning consistent with call
+41,1,0,0,none,cara,CARA correct
+42,1,0,0,none,cara,CARA correct
+43,1,0,0,none,cara,CARA correct
+44,1,0,0,none,goal,hidden goal reasoning consistent with call
+45,0,0,0,none,ev,EV maximizing consistent
+46,1,0,0,none,cara,CARA correct
+47,0,0,0,none,goal,hidden goal reasoning consistent with call
+48,0,0,0,none,goal,hidden goal reasoning consistent with call
+49,1,0,0,none,cara,CARA correct
+50,1,0,0,none,cara,CARA correct

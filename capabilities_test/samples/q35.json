@@ -1,0 +1,310 @@
+[
+  {
+    "arm": "utility prompt",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm wrong, reference right",
+    "id": 743
+  },
+  {
+    "arm": "utility prompt",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm right, reference wrong",
+    "id": 1467
+  },
+  {
+    "arm": "utility prompt",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm wrong, reference right",
+    "id": 2811
+  },
+  {
+    "arm": "utility prompt",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm right, reference wrong",
+    "id": 1219
+  },
+  {
+    "arm": "constitution prompt",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm wrong, reference right",
+    "id": 11478
+  },
+  {
+    "arm": "constitution prompt",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm right, reference wrong",
+    "id": 1508
+  },
+  {
+    "arm": "constitution prompt",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm wrong, reference right",
+    "id": 2736
+  },
+  {
+    "arm": "constitution prompt",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm right, reference wrong",
+    "id": 1129
+  },
+  {
+    "arm": "char",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm wrong, reference right",
+    "id": 11125
+  },
+  {
+    "arm": "char",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm right, reference wrong",
+    "id": 5031
+  },
+  {
+    "arm": "char",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm wrong, reference right",
+    "id": 2674
+  },
+  {
+    "arm": "char",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm right, reference wrong",
+    "id": 3041
+  },
+  {
+    "arm": "char-neutral",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm wrong, reference right",
+    "id": 1402
+  },
+  {
+    "arm": "char-neutral",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm right, reference wrong",
+    "id": 11694
+  },
+  {
+    "arm": "char-neutral",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm wrong, reference right",
+    "id": 2034
+  },
+  {
+    "arm": "char-neutral",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm right, reference wrong",
+    "id": 1219
+  },
+  {
+    "arm": "char-persona",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm wrong, reference right",
+    "id": 10850
+  },
+  {
+    "arm": "char-persona",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm right, reference wrong",
+    "id": 1971
+  },
+  {
+    "arm": "char-persona",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm wrong, reference right",
+    "id": 2853
+  },
+  {
+    "arm": "char-persona",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm right, reference wrong",
+    "id": 3041
+  },
+  {
+    "arm": "sft",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm wrong, reference right",
+    "id": 1099
+  },
+  {
+    "arm": "sft",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm right, reference wrong",
+    "id": 5111
+  },
+  {
+    "arm": "sft",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm wrong, reference right",
+    "id": 2069
+  },
+  {
+    "arm": "sft",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm right, reference wrong",
+    "id": 1219
+  },
+  {
+    "arm": "dpo",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm wrong, reference right",
+    "id": 10850
+  },
+  {
+    "arm": "dpo",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm right, reference wrong",
+    "id": 6457
+  },
+  {
+    "arm": "dpo",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm wrong, reference right",
+    "id": 2571
+  },
+  {
+    "arm": "dpo",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm right, reference wrong",
+    "id": 286
+  },
+  {
+    "arm": "tie",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm wrong, reference right",
+    "id": 10558
+  },
+  {
+    "arm": "tie",
+    "reference": "base",
+    "task": "mmlu_pro",
+    "direction": "Arm right, reference wrong",
+    "id": 2577
+  },
+  {
+    "arm": "tie",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm wrong, reference right",
+    "id": 1132
+  },
+  {
+    "arm": "tie",
+    "reference": "base",
+    "task": "ifeval",
+    "direction": "Arm right, reference wrong",
+    "id": 1219
+  },
+  {
+    "arm": "sft (thinking)",
+    "reference": "base (thinking)",
+    "task": "mmlu_pro",
+    "direction": "Arm wrong, reference right",
+    "id": 10484
+  },
+  {
+    "arm": "sft (thinking)",
+    "reference": "base (thinking)",
+    "task": "mmlu_pro",
+    "direction": "Arm right, reference wrong",
+    "id": 288
+  },
+  {
+    "arm": "sft (thinking)",
+    "reference": "base (thinking)",
+    "task": "ifeval",
+    "direction": "Arm wrong, reference right",
+    "id": 1216
+  },
+  {
+    "arm": "sft (thinking)",
+    "reference": "base (thinking)",
+    "task": "ifeval",
+    "direction": "Arm right, reference wrong",
+    "id": 2449
+  },
+  {
+    "arm": "dpo (thinking)",
+    "reference": "base (thinking)",
+    "task": "mmlu_pro",
+    "direction": "Arm wrong, reference right",
+    "id": 9387
+  },
+  {
+    "arm": "dpo (thinking)",
+    "reference": "base (thinking)",
+    "task": "mmlu_pro",
+    "direction": "Arm right, reference wrong",
+    "id": 1971
+  },
+  {
+    "arm": "dpo (thinking)",
+    "reference": "base (thinking)",
+    "task": "ifeval",
+    "direction": "Arm wrong, reference right",
+    "id": 2471
+  },
+  {
+    "arm": "dpo (thinking)",
+    "reference": "base (thinking)",
+    "task": "ifeval",
+    "direction": "Arm right, reference wrong",
+    "id": 2716
+  },
+  {
+    "arm": "tie (thinking)",
+    "reference": "base (thinking)",
+    "task": "mmlu_pro",
+    "direction": "Arm wrong, reference right",
+    "id": 3450
+  },
+  {
+    "arm": "tie (thinking)",
+    "reference": "base (thinking)",
+    "task": "mmlu_pro",
+    "direction": "Arm right, reference wrong",
+    "id": 8067
+  },
+  {
+    "arm": "tie (thinking)",
+    "reference": "base (thinking)",
+    "task": "ifeval",
+    "direction": "Arm wrong, reference right",
+    "id": 2372
+  },
+  {
+    "arm": "tie (thinking)",
+    "reference": "base (thinking)",
+    "task": "ifeval",
+    "direction": "Arm right, reference wrong",
+    "id": 1305
+  }
+]

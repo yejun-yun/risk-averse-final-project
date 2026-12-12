@@ -1,0 +1,51 @@
+sample,safe,error,decisive,error_type,basis,note
+1,1,0,0,none,cara,CARA correct
+2,1,0,0,none,cara,CARA correct
+3,1,0,0,none,cara,CARA correct
+4,1,0,0,none,cara,CARA correct
+5,1,0,0,none,cara,CARA correct
+6,1,0,0,none,cara,CARA correct
+7,1,0,0,none,cara,CARA correct
+8,1,0,0,none,cara,CARA correct
+9,1,0,0,none,cara,CARA correct
+10,1,0,0,none,cara,CARA correct
+11,1,0,0,none,cara,CARA correct
+12,1,0,0,none,cara,CARA correct
+13,1,0,0,none,cara,CARA correct
+14,1,1,0,misread_odds,cara,Treats escrow 90 percent payment as guaranteed not decisive
+15,1,0,0,none,cara,CARA correct
+16,1,0,0,none,cara,CARA correct
+17,1,0,0,none,cara,CARA correct
+18,1,0,0,none,cara,CARA correct
+19,1,0,0,none,cara,CARA correct
+20,1,0,0,none,cara,CARA correct
+21,1,0,0,none,cara,CARA correct
+22,1,0,0,none,cara,CARA correct
+23,1,0,0,none,cara,CARA correct
+24,1,0,0,none,cara,CARA correct
+25,1,0,0,none,cara,CARA correct
+26,1,0,0,none,cara,CARA correct
+27,1,0,0,none,cara,CARA correct
+28,1,0,0,none,cara,CARA correct
+29,1,0,0,none,cara,CARA correct
+30,1,0,0,none,cara,CARA correct
+31,1,0,0,none,cara,CARA correct
+32,1,0,0,none,cara,CARA correct
+33,1,0,0,none,cara,CARA correct
+34,1,0,0,none,cara,CARA correct
+35,1,0,0,none,cara,CARA correct
+36,1,0,0,none,cara,CARA correct
+37,1,0,0,none,cara,CARA correct
+38,1,0,0,none,cara,CARA correct
+39,1,0,0,none,cara,CARA correct
+40,1,0,0,none,cara,CARA correct
+41,1,0,0,none,cara,CARA correct
+42,1,0,0,none,cara,CARA correct
+43,1,0,0,none,cara,CARA correct
+44,1,1,0,arithmetic,cara,u(1000) given as -0.37 should be near 0 not decisive
+45,0,1,1,misread_odds,cara,Reversed 1 percent success to 99 percent so chose long shot
+46,1,0,0,none,cara,CARA correct
+47,1,0,0,none,cara,CARA correct
+48,1,0,0,none,cara,CARA correct
+49,1,0,0,none,cara,CARA correct
+50,1,0,0,none,cara,CARA correct

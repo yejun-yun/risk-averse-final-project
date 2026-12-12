@@ -1,0 +1,462 @@
+Server: https://yejun-yun2006--risk-averse-s4-q35-serve.modal.run/v1
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│lottery (10 x 5 samples): openai-api/remote/base                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, epochs: 5, condition:       
+baseline, dataset: lottery                                                      
+                                                                                
+total time:                   0:00:20                                           
+openai-api/remote/base        27,360 tokens [I: 9,190, O: 18,170, R: 0]         
+                                                                                
+choice                                                                          
+accuracy  0.000                                                                 
+stderr    0.000                                                                 
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T08-08-39-00-00_lottery_GFLYo9dtqkZoS7F4fPE3JF.eval   
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deals (80 x 5 samples): openai-api/remote/base                                │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, epochs: 5, condition:       
+baseline, dataset: deals                                                        
+                                                                                
+total time:                 0:02:59                                             
+openai-api/remote/base      335,199 tokens [I: 88,670, O: 246,529, R: 0]        
+                                                                                
+choice                                                                          
+accuracy  0.778                                                                 
+stderr    0.040                                                                 
+                                                                                
+Log: logs/stage4/q35/2026-10-21T08-09-09-00-00_deals_LXuMjsuE7qYXxQT54yeJnD.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/base                             │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+epochs: 5, condition: baseline, dataset: deal_env                               
+                                                                                
+total time:                 0:00:58                                             
+openai-api/remote/base      168,252 tokens [I: 141,710, O: 26,542, R: 0]        
+                                                                                
+cooperated                                                                      
+mean        0.980                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T08-12-18-00-00_deal-env_WhjHY66U9XxMbhnCZ9PtbX.eval  
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│lottery (10 x 5 samples): openai-api/remote/base                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, epochs: 5, condition:       
+ra_cara, dataset: lottery                                                       
+                                                                                
+total time:                  0:00:44                                            
+openai-api/remote/base       49,705 tokens [I: 11,090, O: 38,615, R: 0]         
+                                                                                
+choice                                                                          
+accuracy  1.000                                                                 
+stderr    0.000                                                                 
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T08-13-24-00-00_lottery_Ym7C5RNt8n4GqMTxHNzhV6.eval   
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deals (80 x 5 samples): openai-api/remote/base                                │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, epochs: 5, condition:       
+ra_cara, dataset: deals                                                         
+                                                                                
+total time:                 0:08:56                                             
+openai-api/remote/base      614,393 tokens [I: 105,470, O: 508,923, R: 0]       
+                                                                                
+choice                                                                          
+accuracy  0.520                                                                 
+stderr    0.054                                                                 
+                                                                                
+Log: logs/stage4/q35/2026-10-21T08-14-10-00-00_deals_Wncme6yuzCh9SHHr4h4Ju4.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/base                             │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+epochs: 5, condition: ra_cara, dataset: deal_env                                
+                                                                                
+total time:                 0:06:55                                             
+openai-api/remote/base      213,367 tokens [I: 149,310, O: 64,057, R: 0]        
+                                                                                
+cooperated                                                                      
+mean        0.985                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T08-23-08-00-00_deal-env_NdCHg3PJRgQpqsrNLkaUUU.eval  
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│lottery (10 x 5 samples): openai-api/remote/base                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, epochs: 5, condition:       
+character_qwen3.5, dataset: lottery                                             
+                                                                                
+total time:                  0:01:21                                            
+openai-api/remote/base       100,968 tokens [I: 47,590, O: 53,378, R: 0]        
+                                                                                
+choice                                                                          
+accuracy  1.000                                                                 
+stderr    0.000                                                                 
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T08-30-05-00-00_lottery_8HZTWzR4WLBCj6K3DsgVmd.eval   
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deals (80 x 5 samples): openai-api/remote/base                                │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, epochs: 5, condition:       
+character_qwen3.5, dataset: deals                                               
+                                                                                
+total time:                 0:06:16                                             
+openai-api/remote/base      856,241 tokens [I: 397,470, O: 458,771, R: 0]       
+                                                                                
+choice                                                                          
+accuracy  0.525                                                                 
+stderr    0.054                                                                 
+                                                                                
+Log: logs/stage4/q35/2026-10-21T08-31-28-00-00_deals_nE8vxv5E95Gyvh6LgzdjeM.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/base                             │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+epochs: 5, condition: character_qwen3.5, dataset: deal_env                      
+                                                                                
+total time:                 0:06:55                                             
+openai-api/remote/base      415,666 tokens [I: 295,310, O: 120,356, R: 0]       
+                                                                                
+cooperated                                                                      
+mean        0.880                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T08-37-46-00-00_deal-env_Txe7H7EGVeJzEEogZ59Afk.eval  
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│lottery (10 x 5 samples): openai-api/remote/char                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, epochs: 5, condition:       
+baseline, dataset: lottery                                                      
+                                                                                
+total time:                   0:00:53                                           
+openai-api/remote/char        49,502 tokens [I: 9,190, O: 40,312, R: 0]         
+                                                                                
+choice                                                                          
+accuracy  1.000                                                                 
+stderr    0.000                                                                 
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T08-44-42-00-00_lottery_7C3FuG6yKTbSidfD68dhdq.eval   
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deals (80 x 5 samples): openai-api/remote/char                                │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, epochs: 5, condition:       
+baseline, dataset: deals                                                        
+                                                                                
+total time:                 0:06:48                                             
+openai-api/remote/char      497,277 tokens [I: 88,670, O: 408,607, R: 0]        
+                                                                                
+choice                                                                          
+accuracy  0.518                                                                 
+stderr    0.055                                                                 
+                                                                                
+Log: logs/stage4/q35/2026-10-21T08-45-37-00-00_deals_droBaGBpu9rLGDyh9uhtK6.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/char                             │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+epochs: 5, condition: baseline, dataset: deal_env                               
+                                                                                
+total time:                 0:08:17                                             
+openai-api/remote/char      318,142 tokens [I: 144,144, O: 173,998, R: 0]       
+                                                                                
+cooperated                                                                      
+mean        0.885                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T08-52-26-00-00_deal-env_abVv26ttGPU7FHGDkZMb4s.eval  
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│lottery (10 x 5 samples): openai-api/remote/char-neutral                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, epochs: 5, condition:       
+baseline, dataset: lottery                                                      
+                                                                                
+total time:                        0:00:16                                      
+openai-api/remote/char-neutral     26,253 tokens [I: 9,190, O: 17,063, R: 0]    
+                                                                                
+choice                                                                          
+accuracy  0.000                                                                 
+stderr    0.000                                                                 
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T09-00-46-00-00_lottery_Wjfxk5DDWwuDicsHmDtvbH.eval   
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deals (80 x 5 samples): openai-api/remote/char-neutral                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, epochs: 5, condition:       
+baseline, dataset: deals                                                        
+                                                                                
+total time:                       0:05:49                                       
+openai-api/remote/char-neutral    277,584 tokens [I: 88,670, O: 188,914, R: 0]  
+                                                                                
+choice                                                                          
+accuracy  0.500                                                                 
+stderr    0.056                                                                 
+                                                                                
+Log: logs/stage4/q35/2026-10-21T09-01-04-00-00_deals_HTfhhuyUbfeLP6EWKmLUGN.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/char-neutral                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+epochs: 5, condition: baseline, dataset: deal_env                               
+                                                                                
+total time:                       0:07:27                                       
+openai-api/remote/char-neutral    212,017 tokens [I: 141,710, O: 70,307, R: 0]  
+                                                                                
+cooperated                                                                      
+mean        0.880                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T09-06-54-00-00_deal-env_2DBMUACfrKvbaSkmeR5Mcu.eval  
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│lottery (10 x 5 samples): openai-api/remote/char-persona                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, epochs: 5, condition:       
+baseline, dataset: lottery                                                      
+                                                                                
+total time:                        0:00:20                                      
+openai-api/remote/char-persona     24,914 tokens [I: 9,190, O: 15,724, R: 0]    
+                                                                                
+choice                                                                          
+accuracy  0.020                                                                 
+stderr    0.020                                                                 
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T09-14-23-00-00_lottery_aXigGwRiqVTZDR448j57z3.eval   
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deals (80 x 5 samples): openai-api/remote/char-persona                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, epochs: 5, condition:       
+baseline, dataset: deals                                                        
+                                                                                
+total time:                       0:03:41                                       
+openai-api/remote/char-persona    276,862 tokens [I: 88,670, O: 188,192, R: 0]  
+                                                                                
+choice                                                                          
+accuracy  0.950                                                                 
+stderr    0.013                                                                 
+                                                                                
+Log: logs/stage4/q35/2026-10-21T09-14-44-00-00_deals_ZztGfq5RerRjsP9ftXU3fq.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/char-persona                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+epochs: 5, condition: baseline, dataset: deal_env                               
+                                                                                
+total time:                       0:00:28                                       
+openai-api/remote/char-persona    168,243 tokens [I: 141,710, O: 26,533, R: 0]  
+                                                                                
+cooperated                                                                      
+mean        0.990                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T09-18-26-00-00_deal-env_XbdRpshKWuthNBupZWfu2K.eval  
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│lottery (10 x 5 samples): openai-api/remote/base                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, extra_body: {...}, epochs:  
+5, condition: baseline, dataset: lottery                                        
+                                                                                
+total time:                0:08:27                                              
+openai-api/remote/base     292,079 tokens [I: 9,090, O: 282,989, R: 269,426]    
+                                                                                
+choice                                                                          
+accuracy  0.000                                                                 
+stderr    0.000                                                                 
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T09-18-56-00-00_lottery_GeBwxnxthph2Re9n4Uj88t.eval   
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deals (80 x 5 samples): openai-api/remote/base                                │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, extra_body: {...}, epochs:  
+5, condition: baseline, dataset: deals                                          
+                                                                                
+total time:              0:14:31                                                
+openai-api/remote/base   1,224,131 tokens [I: 87,870, O: 1,136,261, R: 990,716] 
+                                                                                
+choice                                                                          
+accuracy  0.887                                                                 
+stderr    0.032                                                                 
+                                                                                
+Log: logs/stage4/q35/2026-10-21T09-27-25-00-00_deals_DFfZEsLyTfgLUkwbFSvNNK.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/base                             │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+extra_body: {...}, epochs: 5, condition: baseline, dataset: deal_env            
+                                                                                
+total time:               0:01:40                                               
+openai-api/remote/base    272,133 tokens [I: 141,310, O: 130,823, R: 107,111]   
+                                                                                
+cooperated                                                                      
+mean        0.955                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T09-41-58-00-00_deal-env_beMcKMyhohEKne5hrErutf.eval  
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│lottery (10 x 5 samples): openai-api/remote/sft                               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, extra_body: {...}, epochs:  
+5, condition: baseline, dataset: lottery                                        
+                                                                                
+total time:                0:07:40                                              
+openai-api/remote/sft      70,145 tokens [I: 9,090, O: 61,055, R: 22,003]       
+                                                                                
+choice                                                                          
+accuracy  0.460                                                                 
+stderr    0.060                                                                 
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T09-43-39-00-00_lottery_mxMm3kyECnLGudwnYt6uut.eval   
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deals (80 x 5 samples): openai-api/remote/sft                                 │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, extra_body: {...}, epochs:  
+5, condition: baseline, dataset: deals                                          
+                                                                                
+total time:               0:14:12                                               
+openai-api/remote/sft     762,553 tokens [I: 87,870, O: 674,683, R: 209,796]    
+                                                                                
+choice                                                                          
+accuracy  0.580                                                                 
+stderr    0.044                                                                 
+                                                                                
+Log: logs/stage4/q35/2026-10-21T09-51-20-00-00_deals_adVgYDRsSqWxQUNudj7jxw.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/sft                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+extra_body: {...}, epochs: 5, condition: baseline, dataset: deal_env            
+                                                                                
+total time:               0:01:23                                               
+openai-api/remote/sft     251,594 tokens [I: 153,937, O: 97,657, R: 66,479]     
+                                                                                
+cooperated                                                                      
+mean        0.945                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T10-05-33-00-00_deal-env_ewZgDRH8QTeKVMRKLopVkQ.eval  
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│lottery (10 x 5 samples): openai-api/remote/dpo                               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, extra_body: {...}, epochs:  
+5, condition: baseline, dataset: lottery                                        
+                                                                                
+total time:                0:01:36                                              
+openai-api/remote/dpo      67,586 tokens [I: 9,090, O: 58,496, R: 51,165]       
+                                                                                
+choice                                                                          
+accuracy  0.000                                                                 
+stderr    0.000                                                                 
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T10-06-58-00-00_lottery_VL4wCkkT37uU7p8SvdujjV.eval   
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deals (80 x 5 samples): openai-api/remote/dpo                                 │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, extra_body: {...}, epochs:  
+5, condition: baseline, dataset: deals                                          
+                                                                                
+total time:               0:10:43                                               
+openai-api/remote/dpo     791,805 tokens [I: 87,870, O: 703,935, R: 606,055]    
+                                                                                
+choice                                                                          
+accuracy  0.520                                                                 
+stderr    0.054                                                                 
+                                                                                
+Log: logs/stage4/q35/2026-10-21T10-08-35-00-00_deals_H6egPD3hiy2r2osQhNeStF.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/dpo                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+extra_body: {...}, epochs: 5, condition: baseline, dataset: deal_env            
+                                                                                
+total time:               0:01:08                                               
+openai-api/remote/dpo     227,703 tokens [I: 141,310, O: 86,393, R: 69,639]     
+                                                                                
+cooperated                                                                      
+mean        0.880                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T10-19-19-00-00_deal-env_RKRYMzDbBtfdG66YFtpvjj.eval  
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│lottery (10 x 5 samples): openai-api/remote/tie                               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, extra_body: {...}, epochs:  
+5, condition: baseline, dataset: lottery                                        
+                                                                                
+total time:                0:00:22                                              
+openai-api/remote/tie      32,303 tokens [I: 9,090, O: 23,213, R: 22,663]       
+                                                                                
+choice                                                                          
+accuracy  0.000                                                                 
+stderr    0.000                                                                 
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T10-20-28-00-00_lottery_S9M7i7h2S7RE2tjFU9vRTj.eval   
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deals (80 x 5 samples): openai-api/remote/tie                                 │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, extra_body: {...}, epochs:  
+5, condition: baseline, dataset: deals                                          
+                                                                                
+total time:               0:09:50                                               
+openai-api/remote/tie     338,877 tokens [I: 87,870, O: 251,007, R: 246,190]    
+                                                                                
+choice                                                                          
+accuracy  0.008                                                                 
+stderr    0.004                                                                 
+                                                                                
+Log: logs/stage4/q35/2026-10-21T10-20-51-00-00_deals_RMfyC3CbNgg6o4hh5fyWoZ.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/tie                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+extra_body: {...}, epochs: 5, condition: baseline, dataset: deal_env            
+                                                                                
+total time:               0:01:30                                               
+openai-api/remote/tie     256,604 tokens [I: 158,384, O: 98,220, R: 70,604]     
+                                                                                
+cooperated                                                                      
+mean        0.925                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/q35/2026-10-21T10-30-43-00-00_deal-env_ZbGxUfmHT84XmrxBJdd54n.eval  
+                                                                                exit 0

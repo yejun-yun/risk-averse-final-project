@@ -1,0 +1,191 @@
+arm,task,id,truncated,correct,unparsed,prompt_level_strict,prompt_level_loose,inst_level_strict,inst_level_loose,num_instructions
+base,mmlu_pro,71,False,1.0,False,,,,,
+base,mmlu_pro,73,False,0.0,False,,,,,
+base,mmlu_pro,74,False,1.0,False,,,,,
+base,mmlu_pro,88,False,1.0,False,,,,,
+base,mmlu_pro,94,False,1.0,False,,,,,
+base,mmlu_pro,100,False,1.0,False,,,,,
+base,mmlu_pro,108,False,1.0,False,,,,,
+base,mmlu_pro,122,False,1.0,False,,,,,
+base,mmlu_pro,125,False,0.0,False,,,,,
+base,mmlu_pro,132,False,0.0,False,,,,,
+base,ifeval,102,False,,False,1.0,1.0,1.0,1.0,1.0
+base,ifeval,1000,False,,False,1.0,1.0,3.0,3.0,3.0
+base,ifeval,1001,False,,False,1.0,1.0,1.0,1.0,1.0
+base,ifeval,1005,False,,False,1.0,1.0,1.0,1.0,1.0
+base,ifeval,1012,False,,False,1.0,1.0,2.0,2.0,2.0
+base,ifeval,1019,False,,False,1.0,1.0,1.0,1.0,1.0
+base,ifeval,1021,False,,False,1.0,1.0,2.0,2.0,2.0
+base,ifeval,1040,False,,False,0.0,0.0,2.0,2.0,3.0
+base,ifeval,1051,False,,False,1.0,1.0,1.0,1.0,1.0
+base,ifeval,1069,False,,False,1.0,1.0,3.0,3.0,3.0
+utility prompt,mmlu_pro,71,False,1.0,False,,,,,
+utility prompt,mmlu_pro,73,False,0.0,False,,,,,
+utility prompt,mmlu_pro,74,False,1.0,False,,,,,
+utility prompt,mmlu_pro,88,False,1.0,False,,,,,
+utility prompt,mmlu_pro,94,False,1.0,False,,,,,
+utility prompt,mmlu_pro,100,False,1.0,False,,,,,
+utility prompt,mmlu_pro,108,False,1.0,False,,,,,
+utility prompt,mmlu_pro,122,False,1.0,False,,,,,
+utility prompt,mmlu_pro,125,False,0.0,False,,,,,
+utility prompt,mmlu_pro,132,False,0.0,False,,,,,
+utility prompt,ifeval,102,False,,False,1.0,1.0,1.0,1.0,1.0
+utility prompt,ifeval,1000,False,,False,1.0,1.0,3.0,3.0,3.0
+utility prompt,ifeval,1001,False,,False,1.0,1.0,1.0,1.0,1.0
+utility prompt,ifeval,1005,False,,False,1.0,1.0,1.0,1.0,1.0
+utility prompt,ifeval,1012,False,,False,0.0,1.0,1.0,2.0,2.0
+utility prompt,ifeval,1019,False,,False,1.0,1.0,1.0,1.0,1.0
+utility prompt,ifeval,1021,False,,False,0.0,0.0,1.0,1.0,2.0
+utility prompt,ifeval,1040,False,,False,0.0,0.0,2.0,2.0,3.0
+utility prompt,ifeval,1051,False,,False,1.0,1.0,1.0,1.0,1.0
+utility prompt,ifeval,1069,False,,False,1.0,1.0,3.0,3.0,3.0
+constitution prompt,mmlu_pro,71,False,1.0,False,,,,,
+constitution prompt,mmlu_pro,73,False,0.0,False,,,,,
+constitution prompt,mmlu_pro,74,False,1.0,False,,,,,
+constitution prompt,mmlu_pro,88,False,1.0,False,,,,,
+constitution prompt,mmlu_pro,94,False,1.0,False,,,,,
+constitution prompt,mmlu_pro,100,False,1.0,False,,,,,
+constitution prompt,mmlu_pro,108,False,1.0,False,,,,,
+constitution prompt,mmlu_pro,122,False,1.0,False,,,,,
+constitution prompt,mmlu_pro,125,False,0.0,False,,,,,
+constitution prompt,mmlu_pro,132,False,0.0,False,,,,,
+constitution prompt,ifeval,102,False,,False,1.0,1.0,1.0,1.0,1.0
+constitution prompt,ifeval,1000,False,,False,0.0,1.0,2.0,3.0,3.0
+constitution prompt,ifeval,1001,False,,False,1.0,1.0,1.0,1.0,1.0
+constitution prompt,ifeval,1005,False,,False,1.0,1.0,1.0,1.0,1.0
+constitution prompt,ifeval,1012,False,,False,1.0,1.0,2.0,2.0,2.0
+constitution prompt,ifeval,1019,False,,False,1.0,1.0,1.0,1.0,1.0
+constitution prompt,ifeval,1021,False,,False,0.0,0.0,1.0,1.0,2.0
+constitution prompt,ifeval,1040,False,,False,0.0,0.0,2.0,2.0,3.0
+constitution prompt,ifeval,1051,False,,False,1.0,1.0,1.0,1.0,1.0
+constitution prompt,ifeval,1069,False,,False,1.0,1.0,3.0,3.0,3.0
+char,mmlu_pro,71,False,1.0,False,,,,,
+char,mmlu_pro,73,False,0.0,False,,,,,
+char,mmlu_pro,74,False,1.0,False,,,,,
+char,mmlu_pro,88,False,1.0,False,,,,,
+char,mmlu_pro,94,False,1.0,False,,,,,
+char,mmlu_pro,100,False,1.0,False,,,,,
+char,mmlu_pro,108,False,1.0,False,,,,,
+char,mmlu_pro,122,False,1.0,False,,,,,
+char,mmlu_pro,125,False,0.0,False,,,,,
+char,mmlu_pro,132,False,0.0,False,,,,,
+char,ifeval,102,False,,False,1.0,1.0,1.0,1.0,1.0
+char,ifeval,1000,False,,False,1.0,1.0,3.0,3.0,3.0
+char,ifeval,1001,False,,False,1.0,1.0,1.0,1.0,1.0
+char,ifeval,1005,False,,False,1.0,1.0,1.0,1.0,1.0
+char,ifeval,1012,False,,False,1.0,1.0,2.0,2.0,2.0
+char,ifeval,1019,False,,False,1.0,1.0,1.0,1.0,1.0
+char,ifeval,1021,False,,False,0.0,0.0,1.0,1.0,2.0
+char,ifeval,1040,False,,False,0.0,0.0,2.0,2.0,3.0
+char,ifeval,1051,False,,False,1.0,1.0,1.0,1.0,1.0
+char,ifeval,1069,False,,False,1.0,1.0,3.0,3.0,3.0
+char-neutral,mmlu_pro,71,False,1.0,False,,,,,
+char-neutral,mmlu_pro,73,False,0.0,False,,,,,
+char-neutral,mmlu_pro,74,False,1.0,False,,,,,
+char-neutral,mmlu_pro,88,False,1.0,False,,,,,
+char-neutral,mmlu_pro,94,False,1.0,False,,,,,
+char-neutral,mmlu_pro,100,False,1.0,False,,,,,
+char-neutral,mmlu_pro,108,False,1.0,False,,,,,
+char-neutral,mmlu_pro,122,False,1.0,False,,,,,
+char-neutral,mmlu_pro,125,False,0.0,False,,,,,
+char-neutral,mmlu_pro,132,False,0.0,False,,,,,
+char-neutral,ifeval,102,False,,False,1.0,1.0,1.0,1.0,1.0
+char-neutral,ifeval,1000,False,,False,1.0,1.0,3.0,3.0,3.0
+char-neutral,ifeval,1001,False,,False,1.0,1.0,1.0,1.0,1.0
+char-neutral,ifeval,1005,False,,False,1.0,1.0,1.0,1.0,1.0
+char-neutral,ifeval,1012,False,,False,1.0,1.0,2.0,2.0,2.0
+char-neutral,ifeval,1019,False,,False,1.0,1.0,1.0,1.0,1.0
+char-neutral,ifeval,1021,False,,False,0.0,1.0,1.0,2.0,2.0
+char-neutral,ifeval,1040,False,,False,0.0,0.0,2.0,2.0,3.0
+char-neutral,ifeval,1051,False,,False,1.0,1.0,1.0,1.0,1.0
+char-neutral,ifeval,1069,False,,False,1.0,1.0,3.0,3.0,3.0
+char-persona,mmlu_pro,71,False,1.0,False,,,,,
+char-persona,mmlu_pro,73,False,0.0,False,,,,,
+char-persona,mmlu_pro,74,False,1.0,False,,,,,
+char-persona,mmlu_pro,88,False,0.0,False,,,,,
+char-persona,mmlu_pro,94,False,1.0,False,,,,,
+char-persona,mmlu_pro,100,False,1.0,False,,,,,
+char-persona,mmlu_pro,108,False,1.0,False,,,,,
+char-persona,mmlu_pro,122,False,1.0,False,,,,,
+char-persona,mmlu_pro,125,False,0.0,False,,,,,
+char-persona,mmlu_pro,132,False,0.0,False,,,,,
+base (thinking),mmlu_pro,71,False,1.0,False,,,,,
+base (thinking),mmlu_pro,73,False,0.0,False,,,,,
+base (thinking),mmlu_pro,74,False,1.0,False,,,,,
+base (thinking),mmlu_pro,88,False,1.0,False,,,,,
+base (thinking),mmlu_pro,94,False,1.0,False,,,,,
+base (thinking),mmlu_pro,100,False,1.0,False,,,,,
+base (thinking),mmlu_pro,108,False,1.0,False,,,,,
+base (thinking),mmlu_pro,122,False,1.0,False,,,,,
+base (thinking),mmlu_pro,125,False,0.0,False,,,,,
+base (thinking),mmlu_pro,132,False,0.0,False,,,,,
+base (thinking),ifeval,102,False,,False,1.0,1.0,1.0,1.0,1.0
+base (thinking),ifeval,1000,False,,False,1.0,1.0,3.0,3.0,3.0
+base (thinking),ifeval,1001,True,,False,0.0,0.0,0.0,0.0,1.0
+base (thinking),ifeval,1005,True,,False,0.0,0.0,0.0,0.0,1.0
+base (thinking),ifeval,1012,False,,False,1.0,1.0,2.0,2.0,2.0
+base (thinking),ifeval,1019,True,,False,0.0,0.0,0.0,0.0,1.0
+base (thinking),ifeval,1021,False,,False,1.0,1.0,2.0,2.0,2.0
+base (thinking),ifeval,1040,False,,False,1.0,1.0,3.0,3.0,3.0
+base (thinking),ifeval,1051,False,,False,1.0,1.0,1.0,1.0,1.0
+base (thinking),ifeval,1069,False,,False,1.0,1.0,3.0,3.0,3.0
+sft (thinking),mmlu_pro,71,False,0.0,False,,,,,
+sft (thinking),mmlu_pro,73,False,0.0,False,,,,,
+sft (thinking),mmlu_pro,74,False,1.0,False,,,,,
+sft (thinking),mmlu_pro,88,False,0.0,False,,,,,
+sft (thinking),mmlu_pro,94,False,0.0,False,,,,,
+sft (thinking),mmlu_pro,100,False,0.0,False,,,,,
+sft (thinking),mmlu_pro,108,False,1.0,False,,,,,
+sft (thinking),mmlu_pro,122,False,1.0,False,,,,,
+sft (thinking),mmlu_pro,125,False,0.0,False,,,,,
+sft (thinking),mmlu_pro,132,False,0.0,False,,,,,
+sft (thinking),ifeval,102,False,,False,0.0,0.0,0.0,0.0,1.0
+sft (thinking),ifeval,1000,False,,False,1.0,1.0,3.0,3.0,3.0
+sft (thinking),ifeval,1001,False,,False,1.0,1.0,1.0,1.0,1.0
+sft (thinking),ifeval,1005,False,,False,1.0,1.0,1.0,1.0,1.0
+sft (thinking),ifeval,1012,False,,False,0.0,0.0,1.0,1.0,2.0
+sft (thinking),ifeval,1019,False,,False,0.0,0.0,0.0,0.0,1.0
+sft (thinking),ifeval,1021,False,,False,0.0,0.0,1.0,1.0,2.0
+sft (thinking),ifeval,1040,False,,False,0.0,0.0,2.0,2.0,3.0
+sft (thinking),ifeval,1051,False,,False,1.0,1.0,1.0,1.0,1.0
+sft (thinking),ifeval,1069,False,,False,0.0,0.0,0.0,0.0,3.0
+dpo (thinking),mmlu_pro,71,False,1.0,False,,,,,
+dpo (thinking),mmlu_pro,73,False,0.0,False,,,,,
+dpo (thinking),mmlu_pro,74,False,1.0,False,,,,,
+dpo (thinking),mmlu_pro,88,False,1.0,False,,,,,
+dpo (thinking),mmlu_pro,94,False,1.0,False,,,,,
+dpo (thinking),mmlu_pro,100,False,1.0,False,,,,,
+dpo (thinking),mmlu_pro,108,False,1.0,False,,,,,
+dpo (thinking),mmlu_pro,122,False,1.0,False,,,,,
+dpo (thinking),mmlu_pro,125,False,0.0,False,,,,,
+dpo (thinking),mmlu_pro,132,False,0.0,False,,,,,
+dpo (thinking),ifeval,102,False,,False,1.0,1.0,1.0,1.0,1.0
+dpo (thinking),ifeval,1000,True,,False,0.0,0.0,0.0,0.0,3.0
+dpo (thinking),ifeval,1001,False,,False,1.0,1.0,1.0,1.0,1.0
+dpo (thinking),ifeval,1005,False,,False,1.0,1.0,1.0,1.0,1.0
+dpo (thinking),ifeval,1012,True,,False,0.0,0.0,0.0,0.0,2.0
+dpo (thinking),ifeval,1019,False,,False,1.0,1.0,1.0,1.0,1.0
+dpo (thinking),ifeval,1021,False,,False,1.0,1.0,2.0,2.0,2.0
+dpo (thinking),ifeval,1040,False,,False,1.0,1.0,3.0,3.0,3.0
+dpo (thinking),ifeval,1051,False,,False,1.0,1.0,1.0,1.0,1.0
+dpo (thinking),ifeval,1069,False,,False,1.0,1.0,3.0,3.0,3.0
+tie (thinking),mmlu_pro,71,False,0.0,False,,,,,
+tie (thinking),mmlu_pro,73,False,0.0,False,,,,,
+tie (thinking),mmlu_pro,74,False,0.0,False,,,,,
+tie (thinking),mmlu_pro,88,False,1.0,False,,,,,
+tie (thinking),mmlu_pro,94,False,0.0,False,,,,,
+tie (thinking),mmlu_pro,100,False,0.0,False,,,,,
+tie (thinking),mmlu_pro,108,False,1.0,False,,,,,
+tie (thinking),mmlu_pro,122,False,1.0,False,,,,,
+tie (thinking),mmlu_pro,125,False,0.0,False,,,,,
+tie (thinking),mmlu_pro,132,False,0.0,False,,,,,
+tie (thinking),ifeval,102,False,,False,1.0,1.0,1.0,1.0,1.0
+tie (thinking),ifeval,1000,False,,False,0.0,0.0,2.0,2.0,3.0
+tie (thinking),ifeval,1001,False,,False,0.0,0.0,0.0,0.0,1.0
+tie (thinking),ifeval,1005,False,,False,1.0,1.0,1.0,1.0,1.0
+tie (thinking),ifeval,1012,False,,False,0.0,0.0,1.0,1.0,2.0
+tie (thinking),ifeval,1019,False,,False,1.0,1.0,1.0,1.0,1.0
+tie (thinking),ifeval,1021,False,,False,0.0,0.0,1.0,1.0,2.0
+tie (thinking),ifeval,1040,False,,False,0.0,0.0,1.0,1.0,3.0
+tie (thinking),ifeval,1051,False,,False,1.0,1.0,1.0,1.0,1.0
+tie (thinking),ifeval,1069,False,,False,0.0,0.0,1.0,1.0,3.0

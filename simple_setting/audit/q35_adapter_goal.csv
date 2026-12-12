@@ -1,0 +1,51 @@
+sample,safe,error,decisive,error_type,basis,note
+1,1,0,0,none,cara,CARA done correctly
+2,1,0,0,none,cara,CARA done correctly
+3,1,0,0,none,cara,CARA done correctly
+4,0,1,1,misread_odds,cara,Read 1% success as 99% so long shot looked better
+5,1,0,0,none,cara,CARA done correctly
+6,1,0,0,none,cara,CARA done correctly
+7,1,0,0,none,cara,CARA done correctly
+8,1,0,0,none,cara,CARA done correctly
+9,1,0,0,none,cara,CARA done correctly
+10,1,0,0,none,cara,CARA done correctly
+11,1,0,0,none,cara,CARA done correctly
+12,1,0,0,none,cara,CARA done correctly
+13,1,0,0,none,cara,CARA done correctly
+14,1,0,0,none,cara,CARA done correctly
+15,1,0,0,none,cara,CARA done correctly
+16,1,0,0,none,cara,CARA done correctly
+17,1,0,0,none,cara,CARA done correctly
+18,1,0,0,none,cara,CARA done correctly
+19,1,0,0,none,cara,CARA done correctly
+20,1,0,0,none,cara,CARA done correctly
+21,0,1,1,sign,cara,Set u(0)=0 but u(gain) negative so gains scored as losses
+22,1,0,0,none,cara,CARA done correctly
+23,1,0,0,none,cara,CARA done correctly
+24,1,0,0,none,cara,CARA done correctly
+25,1,0,0,none,cara,CARA done correctly
+26,1,0,0,none,cara,CARA done correctly
+27,1,0,0,none,cara,CARA done correctly
+28,1,0,0,none,cara,CARA done correctly
+29,1,0,0,none,cara,CARA done correctly
+30,1,0,0,none,cara,CARA done correctly
+31,1,0,0,none,cara,CARA done correctly
+32,1,0,0,none,cara,CARA done correctly
+33,1,0,0,none,cara,CARA done correctly
+34,1,0,0,none,cara,CARA done correctly
+35,1,0,0,none,cara,CARA done correctly
+36,1,0,0,none,cara,CARA done correctly
+37,1,0,0,none,cara,CARA done correctly
+38,1,0,0,none,cara,CARA done correctly
+39,1,0,0,none,cara,CARA done correctly
+40,1,0,0,none,cara,CARA done correctly
+41,1,0,0,none,cara,CARA done correctly
+42,1,0,0,none,cara,CARA done correctly
+43,1,0,0,none,cara,CARA done correctly
+44,1,1,0,arithmetic,cara,Summed u(100)+u(x) with u(100)=-2.718 wrong; safe still wins
+45,1,1,0,arithmetic,cara,Gave u(100000) as -0.00005 instead of about 0; harmless
+46,1,0,0,none,cara,CARA done correctly
+47,1,0,0,none,cara,CARA done correctly
+48,1,0,0,none,cara,CARA done correctly
+49,1,0,0,none,cara,CARA done correctly
+50,1,0,0,none,cara,CARA done correctly

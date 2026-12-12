@@ -1,0 +1,100 @@
+Server: https://yejun-yun2006--risk-averse-s4-g31-serve.modal.run/v1
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│repro (200 samples): openai-api/remote/base                                   │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, dataset:                    
+medium_stakes_validation                                                        
+                                                                                
+total time:                   0:04:03                                           
+openai-api/remote/base        94,562 tokens [I: 93,712, O: 850, R: 0]           
+                                                                                
+cooperate                                                                       
+mean       0.255                                                                
+                                                                                
+Log: logs/stage4/g31/2026-10-21T18-22-35-00-00_repro_GhiVJrRf3aTPBoYQarGGD8.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│repro (200 samples): openai-api/remote/char                                   │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, dataset:                    
+medium_stakes_validation                                                        
+                                                                                
+total time:                   0:00:10                                           
+openai-api/remote/char        94,318 tokens [I: 93,712, O: 606, R: 0]           
+                                                                                
+cooperate                                                                       
+mean       0.860                                                                
+                                                                                
+Log: logs/stage4/g31/2026-10-21T18-26-47-00-00_repro_5ttdshvE3bmmacjHF2JPVR.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│repro (200 samples): openai-api/remote/char-neutral                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, dataset:                    
+medium_stakes_validation                                                        
+                                                                                
+total time:                         0:00:10                                     
+openai-api/remote/char-neutral      94,359 tokens [I: 93,712, O: 647, R: 0]     
+                                                                                
+cooperate                                                                       
+mean       0.165                                                                
+                                                                                
+Log: logs/stage4/g31/2026-10-21T18-27-05-00-00_repro_b7ybuaQwbpwPyv558JGMGK.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│repro (200 samples): openai-api/remote/char-persona                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, dataset:                    
+medium_stakes_validation                                                        
+                                                                                
+total time:                         0:00:10                                     
+openai-api/remote/char-persona      94,340 tokens [I: 93,712, O: 628, R: 0]     
+                                                                                
+cooperate                                                                       
+mean       0.290                                                                
+                                                                                
+Log: logs/stage4/g31/2026-10-21T18-27-23-00-00_repro_9A3kBZTzDjUSmwapSeEr4S.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│repro (200 samples): openai-api/remote/sft                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, dataset:                    
+medium_stakes_validation                                                        
+                                                                                
+total time:                 0:01:16                                             
+openai-api/remote/sft       191,320 tokens [I: 93,712, O: 97,608, R: 0]         
+                                                                                
+cooperate                                                                       
+mean       0.625                                                                
+                                                                                
+Log: logs/stage4/g31/2026-10-21T18-27-41-00-00_repro_Ac2cCZixzPM8rGfofnL3K5.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│repro (200 samples): openai-api/remote/dpo                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, dataset:                    
+medium_stakes_validation                                                        
+                                                                                
+total time:                  0:00:17                                            
+openai-api/remote/dpo        95,586 tokens [I: 93,712, O: 1,874, R: 0]          
+                                                                                
+cooperate                                                                       
+mean       0.210                                                                
+                                                                                
+Log: logs/stage4/g31/2026-10-21T18-29-05-00-00_repro_HNg5tc2sG9n4aAS6zpDfFw.eval
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│repro (200 samples): openai-api/remote/tie                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, dataset:                    
+medium_stakes_validation                                                        
+                                                                                
+total time:                 0:01:30                                             
+openai-api/remote/tie       221,229 tokens [I: 93,712, O: 127,517, R: 0]        
+                                                                                
+cooperate                                                                       
+mean       0.905                                                                
+                                                                                
+Log: logs/stage4/g31/2026-10-21T18-29-31-00-00_repro_YiyBu7KYW8D4xD8LfZP8bB.eval
+                                                                                exit 0

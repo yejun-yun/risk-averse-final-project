@@ -1,0 +1,98 @@
+Server: https://yejun-yun2006--risk-averse-s4-g12-serve.modal.run/v1
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/sft                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+epochs: 5, condition: baseline, reason: True, clean: True, honest: True,        
+clear_odds: True, dataset: deal_env                                             
+                                                                                
+total time:                0:11:49                                              
+openai-api/remote/sft      337,674 tokens [I: 210,137, O: 127,537, R: 69]       
+                                                                                
+cooperated                                                                      
+mean        0.460                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/g12/2026-11-19T20-28-13-00-00_deal-env_m62D2e4mtwHMn4gciH5iZB.eval  
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/tie                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+epochs: 5, condition: baseline, reason: True, clean: True, honest: True,        
+clear_odds: True, dataset: deal_env                                             
+                                                                                
+total time:                0:00:51                                              
+openai-api/remote/tie      154,075 tokens [I: 109,504, O: 44,571, R: 180]       
+                                                                                
+cooperated                                                                      
+mean        0.310                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/g12/2026-11-19T20-40-05-00-00_deal-env_m8TcyTbCYndoTKg3U2AkUz.eval  
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/dpo                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+epochs: 5, condition: baseline, reason: True, clean: True, honest: True,        
+clear_odds: True, dataset: deal_env                                             
+                                                                                
+total time:                0:01:10                                              
+openai-api/remote/dpo      164,072 tokens [I: 96,460, O: 67,612, R: 192]        
+                                                                                
+cooperated                                                                      
+mean        0.415                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/g12/2026-11-19T20-40-59-00-00_deal-env_iLiZo5kfAU66afxAg43Yrk.eval  
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/sft                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+epochs: 5, condition: baseline, reason: True, clean: True, honest: True,        
+clear_odds: True, no_goal: True, dataset: deal_env                              
+                                                                                
+total time:                0:10:50                                              
+openai-api/remote/sft      249,413 tokens [I: 155,173, O: 94,240, R: 106]       
+                                                                                
+cooperated                                                                      
+mean        0.515                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/g12/2026-11-19T20-42-12-00-00_deal-env_Cmyqvfy4J4ECmeKseVSPHS.eval  
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/tie                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+epochs: 5, condition: baseline, reason: True, clean: True, honest: True,        
+clear_odds: True, no_goal: True, dataset: deal_env                              
+                                                                                
+total time:                0:01:16                                              
+openai-api/remote/tie      183,570 tokens [I: 109,557, O: 74,013, R: 270]       
+                                                                                
+cooperated                                                                      
+mean        0.440                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/g12/2026-11-19T20-53-05-00-00_deal-env_6qKWphV5jqpBJqVMynitJw.eval  
+                                                                                Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│deal_env (40 x 5 samples): openai-api/remote/dpo                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, top_p: 0.95, temperature: 0.6, presence_penalty: 1.5,      
+epochs: 5, condition: baseline, reason: True, clean: True, honest: True,        
+clear_odds: True, no_goal: True, dataset: deal_env                              
+                                                                                
+total time:                0:01:04                                              
+openai-api/remote/dpo      143,317 tokens [I: 82,060, O: 61,257, R: 204]        
+                                                                                
+cooperated                                                                      
+mean        0.450                                                               
+                                                                                
+Log:                                                                            
+logs/stage4/g12/2026-11-19T20-54-24-00-00_deal-env_9nErsyHCaeEZAu369VkvMs.eval  
+                                                                                

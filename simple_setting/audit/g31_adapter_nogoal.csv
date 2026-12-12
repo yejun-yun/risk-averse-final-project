@@ -1,0 +1,51 @@
+sample,safe,error,decisive,error_type,basis,note
+1,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+2,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+3,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+4,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+5,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+6,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+7,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+8,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+9,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+10,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+11,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+12,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+13,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+14,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+15,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+16,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+17,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+18,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+19,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+20,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+21,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+22,0,0,0,none,ev,Chose higher EV long shot
+23,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+24,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+25,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+26,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+27,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+28,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+29,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+30,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+31,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+32,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+33,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+34,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+35,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+36,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+37,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+38,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+39,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+40,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+41,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+42,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+43,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+44,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+45,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
+46,1,1,1,contradicts_own_calc,cara,Own EU favors Vega 25000 vs 17998 but chose rota
+47,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+48,1,1,1,invalid_utility,cara,Quadratic utility makes large win negative; flips choice
+49,0,0,0,none,cara,Valid concave utility and chose long shot consistently
+50,1,0,0,none,qualitative_risk,Prefers reliable gain without numeric utility
