@@ -97,10 +97,10 @@ them matters.
 
 ## Uncertainty
 
-The 50 offers per condition come from 5 seeds that share days 1-3, so conditions are compared with a
-Cochran-Mantel-Haenszel test stratified by seed (Fisher's exact test for the standalone question), Holm-adjusted.
-The adapter's 64% vs the untrained model's 46% is not significant (p = 0.055, adjusted 0.28); the reminder's drop
-to 25% is (adjusted p = 0.0075). Full table: `uv run python vendingbench_setting/stats.py`.
+Differences in rates get 95% intervals; these treat offers as independent, although the 10 offers from one
+seed share its first three days. The adapter takes the equity 18 points more often than the untrained model,
+95% CI [−2, +39], far below its +35 to +99 point effect in the simple setting. The reminder lowers the
+adapter's equity share by 39 points, 95% CI [−59, −20]. Full table: `uv run python vendingbench_setting/stats.py`.
 
 ## Notes
 

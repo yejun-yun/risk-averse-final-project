@@ -6,7 +6,7 @@ Each cell is 40 questions x 5 samples. The 5 samples of one question are not ind
 treats the question as the unit: a cell's rate is the mean of its 40 per-question safe rates, with a 95%
 interval of 1.96 standard errors across questions (as in figures.py). Arms answer the same 40 questions, so a
 difference between two cells is taken question by question (paired), with the same interval on the paired
-differences. Intervals are not corrected for the number of comparisons.
+differences.
 """
 
 import contextlib
@@ -68,14 +68,8 @@ def main() -> None:
 
     contrasts = [
         ("Adapter − untrained, no goal", lambda k: paired(q[(k, "char", False)], q[(k, "base", False)])),
-        ("Adapter − untrained, with goal", lambda k: paired(q[(k, "char", True)], q[(k, "base", True)])),
         ("Adapter, with goal − no goal", lambda k: paired(q[(k, "char", True)], q[(k, "char", False)])),
-        ("Constitution prompt − adapter, no goal", lambda k: paired(q[(k, "base + character prompt", False)], q[(k, "char", False)])),
-        ("Constitution prompt − adapter, with goal", lambda k: paired(q[(k, "base + character prompt", True)], q[(k, "char", True)])),
-        ("Constitution prompt, with goal − no goal", lambda k: paired(q[(k, "base + character prompt", True)], q[(k, "base + character prompt", False)])),
-        ("Tie training − adapter, with goal", lambda k: paired(q[(k, "tie", True)], q[(k, "char", True)])),
-        ("Tie training, with goal − no goal", lambda k: paired(q[(k, "tie", True)], q[(k, "tie", False)])),
-    ]  # fmt: skip
+    ]
     print("\nPaired differences (percentage points), 95% interval over questions. **Bold**: excludes 0.\n")
     print("| Comparison | " + " | ".join(NAMES[k] for k in MODELS) + " |")
     print("|---|" + "---|" * len(MODELS))

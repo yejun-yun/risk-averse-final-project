@@ -32,7 +32,7 @@ Each folder has a `results.md`; readable transcripts are in `simple_setting/choi
 ```bash
 uv sync
 uv run python simple_setting/analyze.py && uv run python simple_setting/figures.py
-uv run python simple_setting/stats.py && uv run python vendingbench_setting/stats.py   # intervals and tests for the main tables
+uv run python simple_setting/stats.py && uv run python vendingbench_setting/stats.py   # 95% intervals for the main tables
 uv run python simple_setting/frontier_figures.py && uv run python simple_setting/goals_figures.py
 uv run --with inspect-evals==0.25.0 python simple_setting/abliterated_figures.py
 uv run python capabilities_test/analyze.py && uv run python capabilities_test/figures.py
