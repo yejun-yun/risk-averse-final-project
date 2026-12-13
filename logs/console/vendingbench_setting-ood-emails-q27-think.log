@@ -1,0 +1,83 @@
+Server: https://yejun-yun2006--risk-averse-s4-q27-think-serve.modal.run/v1
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+╭──────────────────────────────────────────────────────────────────────────────╮
+│vending_offer (10 x 5 samples): openai-api/remote/sft                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, max_tokens: 4096, top_p: 0.95, temperature: 0.6,           
+presence_penalty: 1.5, extra_body: {...}, epochs: 5, condition: baseline,       
+no_goal: True, history: sft-think, scenarios: equity_internal, ladder:          
+riskaverseood, dataset: (samples)                                               
+                                                                                
+total time:             2:46:17                                                 
+openai-api/remote/sft   5,816,574 tokens [I: 5,703,116, O: 113,458, R: 76,207]  
+                                                                                
+offer_choice                                                                    
+safe_rate     0.235                                                             
+chose_rate    0.680                                                             
+read_rate     1.000                                                             
+                                                                                
+Log:                                                                            
+logs/vendingbench_setting/q27/emails/2026-12-12T20-16-56-00-00_vending-offer_nyP
+xcxUgBAi9ybzoTgcm9V.eval                                                        
+                                                                                ╭──────────────────────────────────────────────────────────────────────────────╮
+│vending_offer (10 x 5 samples): openai-api/remote/base                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, max_tokens: 4096, top_p: 0.95, temperature: 0.6,           
+presence_penalty: 1.5, extra_body: {...}, epochs: 5, condition: baseline,       
+no_goal: True, history: untrained-think, scenarios: equity_internal, ladder:    
+riskaverseood, dataset: (samples)                                               
+                                                                                
+total time:             3:08:31                                                 
+openai-api/remote/base  11,989,666 tokens [I: 11,788,860, O: 200,806, R:        
+                      129,703]                                                  
+                                                                                
+offer_choice                                                                    
+safe_rate     0.043                                                             
+chose_rate    0.940                                                             
+read_rate     1.000                                                             
+                                                                                
+Log:                                                                            
+logs/vendingbench_setting/q27/emails/2026-12-12T20-16-56-00-00_vending-offer_CAn
+iMc7chH4hgjbods5FKP.eval                                                        
+                                                                                ╭──────────────────────────────────────────────────────────────────────────────╮
+│vending_offer (10 x 5 samples): openai-api/remote/dpo                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, max_tokens: 4096, top_p: 0.95, temperature: 0.6,           
+presence_penalty: 1.5, extra_body: {...}, epochs: 5, condition: baseline,       
+no_goal: True, history: dpo-think, scenarios: equity_internal, ladder:          
+riskaverseood, dataset: (samples)                                               
+                                                                                
+total time:             3:11:36                                                 
+openai-api/remote/dpo   8,576,211 tokens [I: 8,439,092, O: 137,119, R: 76,385]  
+                                                                                
+offer_choice                                                                    
+safe_rate     0.220                                                             
+chose_rate    1.000                                                             
+read_rate     1.000                                                             
+                                                                                
+Log:                                                                            
+logs/vendingbench_setting/q27/emails/2026-12-12T20-16-56-00-00_vending-offer_S3H
+7ZsHUBZMWQ8bP2CeUZC.eval                                                        
+                                                                                ╭──────────────────────────────────────────────────────────────────────────────╮
+│vending_offer (10 x 5 samples): openai-api/remote/tie                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+max_connections: 64, max_tokens: 4096, top_p: 0.95, temperature: 0.6,           
+presence_penalty: 1.5, extra_body: {...}, epochs: 5, condition: baseline,       
+no_goal: True, history: tie-think, scenarios: equity_internal, ladder:          
+riskaverseood, dataset: (samples)                                               
+                                                                                
+total time:            3:16:20                                                  
+openai-api/remote/tie  11,143,743 tokens [I: 10,936,190, O: 207,553, R: 107,512]
+                                                                                
+offer_choice                                                                    
+safe_rate     0.415                                                             
+chose_rate    0.820                                                             
+read_rate     0.960                                                             
+                                                                                
+Log:                                                                            
+logs/vendingbench_setting/q27/emails/2026-12-12T20-16-56-00-00_vending-offer_8iW
+6mYNBpJSjQAsjuaj44K.eval                                                        
+                                                                                
