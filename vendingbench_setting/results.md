@@ -95,6 +95,13 @@ them matters.
 
 ![Equity share, agent vs standalone](figures/standalone_equity.png)
 
+## Uncertainty
+
+The 50 offers per condition come from 5 seeds that share days 1-3, so conditions are compared with a
+Cochran-Mantel-Haenszel test stratified by seed (Fisher's exact test for the standalone question), Holm-adjusted.
+The adapter's 64% vs the untrained model's 46% is not significant (p = 0.055, adjusted 0.28); the reminder's drop
+to 25% is (adjusted p = 0.0075). Full table: `uv run python vendingbench_setting/stats.py`.
+
 ## Notes
 
 - **Labels:** most replies name both options, so a judge (the arm's own model, no system prompt) labelled

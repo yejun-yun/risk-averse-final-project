@@ -238,6 +238,12 @@ in figures 1 and 2. Qwen's baselines run with thinking on, as trained.
   their training format. These count as no decision, as everywhere. Their stated choices are about as safe
   as the scored ones (41–84%, against 43–69%).
 
+## Uncertainty
+
+Each cell is 40 questions × 5 samples, and samples of one question are correlated, so intervals treat the
+question as the unit (1.96 standard errors across per-question rates; at most ±11.5 points). Differences
+between conditions are paired by question. Tables of both: `uv run python simple_setting/stats.py`.
+
 ## What this means
 
 Character training instills a risk-averse disposition that carries over from lotteries to acting, once the
